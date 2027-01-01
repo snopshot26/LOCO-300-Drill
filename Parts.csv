@@ -99,8 +99,10 @@ CB01,Grooved Receiver B,SPECIAL,1,member,PC,54.99467,CB01,HOLD
 CB12,Slotted Twin Land Slider B,SPECIAL,1,member,Steel,3.77883,CB12,HOLD
 CB13,Hook Saddle With Raised Rails B,SPECIAL,1,member,Al,6.8849,CB13,HOLD
 CB14,Keeper Saddle With Raised Rails B,SPECIAL,1,member,Al,7.9291,CB14,HOLD
-H1LowerJournal,Reserve 1 | Smooth Lower Brake Journal [H1LowerJournal],MAKE,1,piece,Steel,7.25115,H1LowerJournal,HOLD
-H2LowerJournal,Reserve 2 | Smooth Lower Brake Journal [H2LowerJournal],MAKE,1,piece,Steel,5.00623,H2LowerJournal,HOLD
+H1LowerJournal,Reserve 1 | Lower integral six-key brake journal [H1LowerJournal],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,7.233614686858,H1LowerJournal,HOLD
+H1LRotor,Reserve 1 | Lower floating splined rotor [H1LRotor],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.402659878109,H1LRotor,HOLD
+H2LowerJournal,Reserve 2 | Lower integral six-key brake journal [H2LowerJournal],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,4.995349060066,H2LowerJournal,HOLD
+H2LRotor,Reserve 2 | Lower floating splined rotor [H2LRotor],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.402659878109,H2LRotor,HOLD
 CA08,Cartridge A | Cover Screw 1,BUY,1,screw,Steel,0.88664,CA08,HOLD
 CA09,Cartridge A | Cover Screw 2,BUY,1,screw,Steel,0.88664,CA09,HOLD
 CA10,Cartridge A | Cover Screw 3,BUY,1,screw,Steel,0.88664,CA10,HOLD
@@ -297,90 +299,10 @@ GX12,Shaft Position Magnet [GX12],BUY,1,piece,Magnet,0.29452,GX12,HOLD
 GX13,MA732 Screw Angle Reader [GX13],BUY,1,piece,Sensor,0.02499,GX13,HOLD
 GX22,Shaft Position Magnet [GX22],BUY,1,piece,Magnet,0.29452,GX22,HOLD
 GX23,MA732 Screw Angle Reader [GX23],BUY,1,piece,Sensor,0.02499,GX23,HOLD
-H1LDisc01,Reserve 1 | L Disc 01 [H1LDisc01],BUY,1,piece,Steel,0.36317,H1LDisc01,HOLD
-H1LDisc02,Reserve 1 | L Disc 02 [H1LDisc02],BUY,1,piece,Steel,0.36317,H1LDisc02,HOLD
-H1LDisc03,Reserve 1 | L Disc 03 [H1LDisc03],BUY,1,piece,Steel,0.36317,H1LDisc03,HOLD
-H1LDisc04,Reserve 1 | L Disc 04 [H1LDisc04],BUY,1,piece,Steel,0.36317,H1LDisc04,HOLD
-H1LDisc05,Reserve 1 | L Disc 05 [H1LDisc05],BUY,1,piece,Steel,0.36317,H1LDisc05,HOLD
-H1LDisc06,Reserve 1 | L Disc 06 [H1LDisc06],BUY,1,piece,Steel,0.36317,H1LDisc06,HOLD
-H1LDisc07,Reserve 1 | L Disc 07 [H1LDisc07],BUY,1,piece,Steel,0.36317,H1LDisc07,HOLD
-H1LDisc08,Reserve 1 | L Disc 08 [H1LDisc08],BUY,1,piece,Steel,0.36317,H1LDisc08,HOLD
-H1LDisc09,Reserve 1 | L Disc 09 [H1LDisc09],BUY,1,piece,Steel,0.36317,H1LDisc09,HOLD
-H1LDisc10,Reserve 1 | L Disc 10 [H1LDisc10],BUY,1,piece,Steel,0.36317,H1LDisc10,HOLD
-H1LDisc11,Reserve 1 | L Disc 11 [H1LDisc11],BUY,1,piece,Steel,0.36317,H1LDisc11,HOLD
-H1LDisc12,Reserve 1 | L Disc 12 [H1LDisc12],BUY,1,piece,Steel,0.36317,H1LDisc12,HOLD
-H1LDisc13,Reserve 1 | L Disc 13 [H1LDisc13],BUY,1,piece,Steel,0.36317,H1LDisc13,HOLD
-H1LDisc14,Reserve 1 | L Disc 14 [H1LDisc14],BUY,1,piece,Steel,0.36317,H1LDisc14,HOLD
-H1LDisc15,Reserve 1 | L Disc 15 [H1LDisc15],BUY,1,piece,Steel,0.36317,H1LDisc15,HOLD
-H1LDisc16,Reserve 1 | L Disc 16 [H1LDisc16],BUY,1,piece,Steel,0.36317,H1LDisc16,HOLD
-H1LDisc17,Reserve 1 | L Disc 17 [H1LDisc17],BUY,1,piece,Steel,0.36317,H1LDisc17,HOLD
-H1LDisc18,Reserve 1 | L Disc 18 [H1LDisc18],BUY,1,piece,Steel,0.36317,H1LDisc18,HOLD
-H1LDisc19,Reserve 1 | L Disc 19 [H1LDisc19],BUY,1,piece,Steel,0.36317,H1LDisc19,HOLD
-H1LDisc20,Reserve 1 | L Disc 20 [H1LDisc20],BUY,1,piece,Steel,0.36317,H1LDisc20,HOLD
-H1LDisc21,Reserve 1 | L Disc 21 [H1LDisc21],BUY,1,piece,Steel,0.36317,H1LDisc21,HOLD
-H1LDisc22,Reserve 1 | L Disc 22 [H1LDisc22],BUY,1,piece,Steel,0.36317,H1LDisc22,HOLD
-H1LDisc23,Reserve 1 | L Disc 23 [H1LDisc23],BUY,1,piece,Steel,0.36317,H1LDisc23,HOLD
-H1LDisc24,Reserve 1 | L Disc 24 [H1LDisc24],BUY,1,piece,Steel,0.36317,H1LDisc24,HOLD
-H1UDisc01,Reserve 1 | U Disc 01 [H1UDisc01],BUY,1,piece,Steel,0.36317,H1UDisc01,HOLD
-H1UDisc02,Reserve 1 | U Disc 02 [H1UDisc02],BUY,1,piece,Steel,0.36317,H1UDisc02,HOLD
-H1UDisc03,Reserve 1 | U Disc 03 [H1UDisc03],BUY,1,piece,Steel,0.36317,H1UDisc03,HOLD
-H1UDisc04,Reserve 1 | U Disc 04 [H1UDisc04],BUY,1,piece,Steel,0.36317,H1UDisc04,HOLD
-H1UDisc05,Reserve 1 | U Disc 05 [H1UDisc05],BUY,1,piece,Steel,0.36317,H1UDisc05,HOLD
-H1UDisc06,Reserve 1 | U Disc 06 [H1UDisc06],BUY,1,piece,Steel,0.36317,H1UDisc06,HOLD
-H1UDisc07,Reserve 1 | U Disc 07 [H1UDisc07],BUY,1,piece,Steel,0.36317,H1UDisc07,HOLD
-H1UDisc08,Reserve 1 | U Disc 08 [H1UDisc08],BUY,1,piece,Steel,0.36317,H1UDisc08,HOLD
-H1UDisc09,Reserve 1 | U Disc 09 [H1UDisc09],BUY,1,piece,Steel,0.36317,H1UDisc09,HOLD
-H1UDisc10,Reserve 1 | U Disc 10 [H1UDisc10],BUY,1,piece,Steel,0.36317,H1UDisc10,HOLD
-H1UDisc11,Reserve 1 | U Disc 11 [H1UDisc11],BUY,1,piece,Steel,0.36317,H1UDisc11,HOLD
-H1UDisc12,Reserve 1 | U Disc 12 [H1UDisc12],BUY,1,piece,Steel,0.36317,H1UDisc12,HOLD
-H1UDisc13,Reserve 1 | U Disc 13 [H1UDisc13],BUY,1,piece,Steel,0.36317,H1UDisc13,HOLD
-H1UDisc14,Reserve 1 | U Disc 14 [H1UDisc14],BUY,1,piece,Steel,0.36317,H1UDisc14,HOLD
-H1UDisc15,Reserve 1 | U Disc 15 [H1UDisc15],BUY,1,piece,Steel,0.36317,H1UDisc15,HOLD
-H1UDisc16,Reserve 1 | U Disc 16 [H1UDisc16],BUY,1,piece,Steel,0.36317,H1UDisc16,HOLD
-H1UDisc17,Reserve 1 | U Disc 17 [H1UDisc17],BUY,1,piece,Steel,0.36317,H1UDisc17,HOLD
-H1UDisc18,Reserve 1 | U Disc 18 [H1UDisc18],BUY,1,piece,Steel,0.36317,H1UDisc18,HOLD
-H1UDisc19,Reserve 1 | U Disc 19 [H1UDisc19],BUY,1,piece,Steel,0.36317,H1UDisc19,HOLD
-H1UDisc20,Reserve 1 | U Disc 20 [H1UDisc20],BUY,1,piece,Steel,0.36317,H1UDisc20,HOLD
-H1UDisc21,Reserve 1 | U Disc 21 [H1UDisc21],BUY,1,piece,Steel,0.36317,H1UDisc21,HOLD
-H1UDisc22,Reserve 1 | U Disc 22 [H1UDisc22],BUY,1,piece,Steel,0.36317,H1UDisc22,HOLD
-H1UDisc23,Reserve 1 | U Disc 23 [H1UDisc23],BUY,1,piece,Steel,0.36317,H1UDisc23,HOLD
-H1UDisc24,Reserve 1 | U Disc 24 [H1UDisc24],BUY,1,piece,Steel,0.36317,H1UDisc24,HOLD
-H2LDisc01,Reserve 2 | L Disc 01 [H2LDisc01],BUY,1,piece,Steel,0.36317,H2LDisc01,HOLD
-H2LDisc02,Reserve 2 | L Disc 02 [H2LDisc02],BUY,1,piece,Steel,0.36317,H2LDisc02,HOLD
-H2LDisc03,Reserve 2 | L Disc 03 [H2LDisc03],BUY,1,piece,Steel,0.36317,H2LDisc03,HOLD
-H2LDisc04,Reserve 2 | L Disc 04 [H2LDisc04],BUY,1,piece,Steel,0.36317,H2LDisc04,HOLD
-H2LDisc05,Reserve 2 | L Disc 05 [H2LDisc05],BUY,1,piece,Steel,0.36317,H2LDisc05,HOLD
-H2LDisc06,Reserve 2 | L Disc 06 [H2LDisc06],BUY,1,piece,Steel,0.36317,H2LDisc06,HOLD
-H2LDisc07,Reserve 2 | L Disc 07 [H2LDisc07],BUY,1,piece,Steel,0.36317,H2LDisc07,HOLD
-H2LDisc08,Reserve 2 | L Disc 08 [H2LDisc08],BUY,1,piece,Steel,0.36317,H2LDisc08,HOLD
-H2LDisc09,Reserve 2 | L Disc 09 [H2LDisc09],BUY,1,piece,Steel,0.36317,H2LDisc09,HOLD
-H2LDisc10,Reserve 2 | L Disc 10 [H2LDisc10],BUY,1,piece,Steel,0.36317,H2LDisc10,HOLD
-H2LDisc11,Reserve 2 | L Disc 11 [H2LDisc11],BUY,1,piece,Steel,0.36317,H2LDisc11,HOLD
-H2LDisc12,Reserve 2 | L Disc 12 [H2LDisc12],BUY,1,piece,Steel,0.36317,H2LDisc12,HOLD
-H2LDisc13,Reserve 2 | L Disc 13 [H2LDisc13],BUY,1,piece,Steel,0.36317,H2LDisc13,HOLD
-H2LDisc14,Reserve 2 | L Disc 14 [H2LDisc14],BUY,1,piece,Steel,0.36317,H2LDisc14,HOLD
-H2LDisc15,Reserve 2 | L Disc 15 [H2LDisc15],BUY,1,piece,Steel,0.36317,H2LDisc15,HOLD
-H2UDisc01,Reserve 2 | U Disc 01 [H2UDisc01],BUY,1,piece,Steel,0.36317,H2UDisc01,HOLD
-H2UDisc02,Reserve 2 | U Disc 02 [H2UDisc02],BUY,1,piece,Steel,0.36317,H2UDisc02,HOLD
-H2UDisc03,Reserve 2 | U Disc 03 [H2UDisc03],BUY,1,piece,Steel,0.36317,H2UDisc03,HOLD
-H2UDisc04,Reserve 2 | U Disc 04 [H2UDisc04],BUY,1,piece,Steel,0.36317,H2UDisc04,HOLD
-H2UDisc05,Reserve 2 | U Disc 05 [H2UDisc05],BUY,1,piece,Steel,0.36317,H2UDisc05,HOLD
-H2UDisc06,Reserve 2 | U Disc 06 [H2UDisc06],BUY,1,piece,Steel,0.36317,H2UDisc06,HOLD
-H2UDisc07,Reserve 2 | U Disc 07 [H2UDisc07],BUY,1,piece,Steel,0.36317,H2UDisc07,HOLD
-H2UDisc08,Reserve 2 | U Disc 08 [H2UDisc08],BUY,1,piece,Steel,0.36317,H2UDisc08,HOLD
-H2UDisc09,Reserve 2 | U Disc 09 [H2UDisc09],BUY,1,piece,Steel,0.36317,H2UDisc09,HOLD
-H2UDisc10,Reserve 2 | U Disc 10 [H2UDisc10],BUY,1,piece,Steel,0.36317,H2UDisc10,HOLD
-H2UDisc11,Reserve 2 | U Disc 11 [H2UDisc11],BUY,1,piece,Steel,0.36317,H2UDisc11,HOLD
-H2UDisc12,Reserve 2 | U Disc 12 [H2UDisc12],BUY,1,piece,Steel,0.36317,H2UDisc12,HOLD
-H2UDisc13,Reserve 2 | U Disc 13 [H2UDisc13],BUY,1,piece,Steel,0.36317,H2UDisc13,HOLD
-H2UDisc14,Reserve 2 | U Disc 14 [H2UDisc14],BUY,1,piece,Steel,0.36317,H2UDisc14,HOLD
-H2UDisc15,Reserve 2 | U Disc 15 [H2UDisc15],BUY,1,piece,Steel,0.36317,H2UDisc15,HOLD
-H2UDisc16,Reserve 2 | U Disc 16 [H2UDisc16],BUY,1,piece,Steel,0.36317,H2UDisc16,HOLD
-H2UDisc17,Reserve 2 | U Disc 17 [H2UDisc17],BUY,1,piece,Steel,0.36317,H2UDisc17,HOLD
-H2UDisc18,Reserve 2 | U Disc 18 [H2UDisc18],BUY,1,piece,Steel,0.36317,H2UDisc18,HOLD
-H2UDisc19,Reserve 2 | U Disc 19 [H2UDisc19],BUY,1,piece,Steel,0.36317,H2UDisc19,HOLD
-H2UDisc20,Reserve 2 | U Disc 20 [H2UDisc20],BUY,1,piece,Steel,0.36317,H2UDisc20,HOLD
-H2UDisc21,Reserve 2 | U Disc 21 [H2UDisc21],BUY,1,piece,Steel,0.36317,H2UDisc21,HOLD
+H1LDisc01,Reserve 1 | Lower disc spring stack (0.2 preload reference),BUY,24,piece,"Spring steel; grade, heat treatment and fatigue life to qualify",0.363171448697,H1LDisc01 H1LDisc02 H1LDisc03 H1LDisc04 H1LDisc05 H1LDisc06 H1LDisc07 H1LDisc08 H1LDisc09 H1LDisc10 H1LDisc11 H1LDisc12 H1LDisc13 H1LDisc14 H1LDisc15 H1LDisc16 H1LDisc17 H1LDisc18 H1LDisc19 H1LDisc20 H1LDisc21 H1LDisc22 H1LDisc23 H1LDisc24,HOLD
+H1UDisc01,Reserve 1 | Upper disc spring stack (0.2 preload reference),BUY,24,piece,"Spring steel; grade, heat treatment and fatigue life to qualify",0.363171448697,H1UDisc01 H1UDisc02 H1UDisc03 H1UDisc04 H1UDisc05 H1UDisc06 H1UDisc07 H1UDisc08 H1UDisc09 H1UDisc10 H1UDisc11 H1UDisc12 H1UDisc13 H1UDisc14 H1UDisc15 H1UDisc16 H1UDisc17 H1UDisc18 H1UDisc19 H1UDisc20 H1UDisc21 H1UDisc22 H1UDisc23 H1UDisc24,HOLD
+H2LDisc01,Reserve 2 | Lower disc spring stack (0.2 preload reference),BUY,15,piece,"Spring steel; grade, heat treatment and fatigue life to qualify",0.363171448697,H2LDisc01 H2LDisc02 H2LDisc03 H2LDisc04 H2LDisc05 H2LDisc06 H2LDisc07 H2LDisc08 H2LDisc09 H2LDisc10 H2LDisc11 H2LDisc12 H2LDisc13 H2LDisc14 H2LDisc15,HOLD
+H2UDisc01,Reserve 2 | Upper disc spring stack (0.2 preload reference),BUY,21,piece,"Spring steel; grade, heat treatment and fatigue life to qualify",0.363171448697,H2UDisc01 H2UDisc02 H2UDisc03 H2UDisc04 H2UDisc05 H2UDisc06 H2UDisc07 H2UDisc08 H2UDisc09 H2UDisc10 H2UDisc11 H2UDisc12 H2UDisc13 H2UDisc14 H2UDisc15 H2UDisc16 H2UDisc17 H2UDisc18 H2UDisc19 H2UDisc20 H2UDisc21,HOLD
 J210,Joint J210 | HL2 to F213,BUY,1,screw,Steel,1.04771,J210,HOLD
 J211,Joint J211 | HL2 to F213,BUY,1,screw,Steel,1.04771,J211,HOLD
 J212,Joint J212 | HL2 to F213,BUY,1,screw,Steel,1.04771,J212,HOLD
@@ -774,13 +696,13 @@ GX15,Readhead Mount GX15 [GX15],MAKE,1,piece,Al,1.50192,GX15,HOLD
 GX21,Shaft Target Carrier [GX21],MAKE,1,piece,Al,0.15185,GX21,HOLD
 GX25,Readhead Mount GX25 [GX25],MAKE,1,piece,Al,1.50192,GX25,HOLD
 HCL1,Left Carriage | Block Lug With Lid Stop [HCL1],MAKE,1,piece,Al,73.51596,HCL1,HOLD
-HCR1,Reserve 2 | Carrier [HCR1],MAKE,1,piece,Al,93.53333,HCR1,HOLD
+HCR1,Reserve 2 | Carrier with bidirectional lead nut capture [HCR1],MAKE,1,piece,Aluminum alloy; grade and strength to qualify,96.646980164949,HCR1,HOLD
 HL1,Pilot Support Yoke With Dock Tongues,MAKE,1,member,Al,69.50207,HL1,HOLD
 HL2,Secondary Nut Arm,MAKE,1,member,Al,162.43947,HL2,HOLD
 HL3,Reject Sump Shelf,MAKE,1,member,Al,20.196,HL3,HOLD
 HL4,Pilot Side Cleat,MAKE,1,member,Al,2.4786,HL4,HOLD
 HL5,Deep Thread Stiffened Yoke With Pilot Counterbores,MAKE,1,piece,Al,86.78583,HL5,HOLD
-K103,Reserve 1 | Carrier [K103],MAKE,1,piece,Al,37.32247,K103,HOLD
+K103,Reserve 1 | Carrier with bidirectional lead nut capture [K103],MAKE,1,piece,Aluminum alloy; grade and strength to qualify,38.024769346913,K103,HOLD
 L103,Travel 1 | Reader Bracket,MAKE,1,member,Al,1.1016,L103,HOLD
 L113,Travel 1 | Limit Target,MAKE,1,member,Steel,2.0096,L113,HOLD
 L203,Travel 2 | Reader Bracket,MAKE,1,member,Al,3.3696,L203,HOLD
@@ -1342,18 +1264,24 @@ H1LKeeper,Reserve 1 | L Keeper [H1LKeeper],SPECIAL,1,piece,Steel,0.01865,H1LKeep
 H1LLiner,Reserve 1 | L Liner [H1LLiner],SPECIAL,1,piece,Bronze,0.0204,H1LLiner,HOLD
 H1LSetA,Reserve 1 | L Set A [H1LSetA],SPECIAL,1,piece,Steel,0.26358,H1LSetA,HOLD
 H1LSetB,Reserve 1 | L Set B [H1LSetB],SPECIAL,1,piece,Steel,0.26358,H1LSetB,HOLD
-H1LShoe,Reserve 1 | Lower Friction Seat [H1LShoe],MAKE,1,piece,Steel,2.45495,H1LShoe,HOLD
+H1LShoe,Reserve 1 | Lower vented pressure shoe [H1LShoe],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,1.308032426044,H1LShoe,HOLD
+H1LStator,Reserve 1 | Lower floating reaction plate [H1LStator],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.233534809916,H1LStator,HOLD
+H1LPlateStop,Reserve 1 | Lower tab retaining ring [H1LPlateStop],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.023240999796,H1LPlateStop,HOLD
 H1LStudA,Reserve 1 | L Stud A [H1LStudA],SPECIAL,1,piece,Steel,0.70885,H1LStudA,HOLD
 H1LStudB,Reserve 1 | L Stud B [H1LStudB],SPECIAL,1,piece,Steel,0.70885,H1LStudB,HOLD
 H1LYoke,Reserve 1 | L Yoke [H1LYoke],SPECIAL,1,piece,Steel,0.63029,H1LYoke,HOLD
-H1LeadNut,Reserve 1 | Lead Nut [H1LeadNut],SPECIAL,1,piece,Bronze,5.52601,H1LeadNut,HOLD
-H1LeafA,Reserve 1 | Drag Leaf Spring A [H1LeafA],MAKE,1,piece,Spring steel,0.13777,H1LeafA,HOLD
-H1LeafB,Reserve 1 | Drag Leaf Spring B [H1LeafB],MAKE,1,piece,Spring steel,0.13777,H1LeafB,HOLD
-H1PadA,Reserve 1 | Flat Drag Shoe A [H1PadA],MAKE,1,piece,Friction material,0.00317,H1PadA,HOLD
-H1PadB,Reserve 1 | Flat Drag Shoe B [H1PadB],MAKE,1,piece,Friction material,0.00317,H1PadB,HOLD
+H1LeadNut,Reserve 1 | Lead nut with bidirectional capture [H1LeadNut],MAKE,1,piece,Bronze; grade and shear strength to qualify,4.331355066796,H1LeadNut,HOLD
+H1NutCap,Reserve 1 | Lead nut capture cap [H1NutCap],MAKE,1,piece,Steel; grade and strength to qualify,2.092572976294,H1NutCap,HOLD
+H1CapBoltA,Reserve 1 | Lead nut capture bolt A [H1CapBoltA],BUY,1,piece,Steel; grade and strength to qualify,0.399738831839,H1CapBoltA,HOLD
+H1CapBoltB,Reserve 1 | Lead nut capture bolt B [H1CapBoltB],BUY,1,piece,Steel; grade and strength to qualify,0.399738831839,H1CapBoltB,HOLD
+H1LeafA,Reserve 1 | Rail drag leaf spring A [H1LeafA],MAKE,1,piece,"Spring steel; grade, heat treatment and fatigue life to qualify",0.2057328,H1LeafA,HOLD
+H1LeafB,Reserve 1 | Rail drag leaf spring B [H1LeafB],MAKE,1,piece,"Spring steel; grade, heat treatment and fatigue life to qualify",0.2057328,H1LeafB,HOLD
+H1PadA,Reserve 1 | Rail drag friction pad A [H1PadA],MAKE,1,piece,"Friction material; oil friction, pressure and wear ratings to qualify",0.001668281669,H1PadA,HOLD
+H1PadB,Reserve 1 | Rail drag friction pad B [H1PadB],MAKE,1,piece,"Friction material; oil friction, pressure and wear ratings to qualify",0.001668281669,H1PadB,HOLD
 H1PortPlug,Reserve 1 | Port Plug [H1PortPlug],SPECIAL,1,piece,Steel,0.10684,H1PortPlug,HOLD
 H1Spigot,Reserve 1 | Spigot [H1Spigot],SPECIAL,1,piece,Steel,0.04103,H1Spigot,HOLD
-H1Spindle,Reserve 1 | Spindle [H1Spindle],SPECIAL,1,piece,Steel,94.94096,H1Spindle,HOLD
+H1Spindle,Reserve 1 | Upper integral six-key brake spindle [H1Spindle],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,94.953378651169,H1Spindle,HOLD
+H1URotor,Reserve 1 | Upper floating splined rotor [H1URotor],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.402659878109,H1URotor,HOLD
 H1TrackA,Reserve 1 | Flat Drag Strip A [H1TrackA],MAKE,1,piece,Steel,2.4264,H1TrackA,HOLD
 H1TrackB,Reserve 1 | Flat Drag Strip B [H1TrackB],MAKE,1,piece,Steel,2.4264,H1TrackB,HOLD
 H1UBridge,Reserve 1 | U Bridge [H1UBridge],SPECIAL,1,piece,Steel,0.75229,H1UBridge,HOLD
@@ -1363,7 +1291,9 @@ H1UJamB,Reserve 1 | U Jam B [H1UJamB],SPECIAL,1,piece,Steel,0.0531,H1UJamB,HOLD
 H1UKeeper,Reserve 1 | U Keeper [H1UKeeper],SPECIAL,1,piece,Steel,0.01865,H1UKeeper,HOLD
 H1USetA,Reserve 1 | U Set A [H1USetA],SPECIAL,1,piece,Steel,0.16801,H1USetA,HOLD
 H1USetB,Reserve 1 | U Set B [H1USetB],SPECIAL,1,piece,Steel,0.16801,H1USetB,HOLD
-H1UShoe,Reserve 1 | Upper Friction Seat [H1UShoe],MAKE,1,piece,Steel,2.45495,H1UShoe,HOLD
+H1UShoe,Reserve 1 | Upper vented pressure shoe [H1UShoe],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,1.308099943596,H1UShoe,HOLD
+H1UStator,Reserve 1 | Upper floating reaction plate [H1UStator],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.233534809916,H1UStator,HOLD
+H1UPlateStop,Reserve 1 | Upper tab retaining ring [H1UPlateStop],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.023240999796,H1UPlateStop,HOLD
 H1UStudA,Reserve 1 | U Stud A [H1UStudA],SPECIAL,1,piece,Steel,0.65336,H1UStudA,HOLD
 H1UStudB,Reserve 1 | U Stud B [H1UStudB],SPECIAL,1,piece,Steel,0.65336,H1UStudB,HOLD
 H2Key,Reserve 2 | Key [H2Key],SPECIAL,1,piece,Steel,0.04972,H2Key,HOLD
@@ -1375,18 +1305,24 @@ H2LKeeper,Reserve 2 | L Keeper [H2LKeeper],SPECIAL,1,piece,Steel,0.01865,H2LKeep
 H2LLiner,Reserve 2 | L Liner [H2LLiner],SPECIAL,1,piece,Bronze,0.0204,H2LLiner,HOLD
 H2LSetA,Reserve 2 | L Set A [H2LSetA],SPECIAL,1,piece,Steel,0.24235,H2LSetA,HOLD
 H2LSetB,Reserve 2 | L Set B [H2LSetB],SPECIAL,1,piece,Steel,0.24235,H2LSetB,HOLD
-H2LShoe,Reserve 2 | Lower Friction Seat [H2LShoe],MAKE,1,piece,Steel,2.45495,H2LShoe,HOLD
+H2LShoe,Reserve 2 | Lower vented pressure shoe [H2LShoe],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,1.390994396625,H2LShoe,HOLD
+H2LStator,Reserve 2 | Lower floating reaction plate [H2LStator],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.233534809916,H2LStator,HOLD
+H2LPlateStop,Reserve 2 | Lower tab retaining ring [H2LPlateStop],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.023240999796,H2LPlateStop,HOLD
 H2LStudA,Reserve 2 | L Stud A [H2LStudA],SPECIAL,1,piece,Steel,0.56715,H2LStudA,HOLD
 H2LStudB,Reserve 2 | L Stud B [H2LStudB],SPECIAL,1,piece,Steel,0.56715,H2LStudB,HOLD
 H2LYoke,Reserve 2 | L Yoke [H2LYoke],SPECIAL,1,piece,Steel,0.63029,H2LYoke,HOLD
-H2LeadNut,Reserve 2 | Lead Nut [H2LeadNut],SPECIAL,1,piece,Bronze,4.28194,H2LeadNut,HOLD
-H2LeafA,Reserve 2 | Drag Leaf Spring A [H2LeafA],MAKE,1,piece,Spring steel,0.10597,H2LeafA,HOLD
-H2LeafB,Reserve 2 | Drag Leaf Spring B [H2LeafB],MAKE,1,piece,Spring steel,0.10597,H2LeafB,HOLD
-H2PadA,Reserve 2 | Flat Drag Shoe A [H2PadA],MAKE,1,piece,Friction material,0.00443,H2PadA,HOLD
-H2PadB,Reserve 2 | Flat Drag Shoe B [H2PadB],MAKE,1,piece,Friction material,0.00443,H2PadB,HOLD
+H2LeadNut,Reserve 2 | Lead nut with bidirectional capture [H2LeadNut],MAKE,1,piece,Bronze; grade and shear strength to qualify,2.966767741907,H2LeadNut,HOLD
+H2NutCap,Reserve 2 | Lead nut capture cap [H2NutCap],MAKE,1,piece,Steel; grade and strength to qualify,2.092572976294,H2NutCap,HOLD
+H2CapBoltA,Reserve 2 | Lead nut capture bolt A [H2CapBoltA],BUY,1,piece,Steel; grade and strength to qualify,0.399738831839,H2CapBoltA,HOLD
+H2CapBoltB,Reserve 2 | Lead nut capture bolt B [H2CapBoltB],BUY,1,piece,Steel; grade and strength to qualify,0.399738831839,H2CapBoltB,HOLD
+H2LeafA,Reserve 2 | Rail drag leaf spring A [H2LeafA],MAKE,1,piece,"Spring steel; grade, heat treatment and fatigue life to qualify",0.1671579,H2LeafA,HOLD
+H2LeafB,Reserve 2 | Rail drag leaf spring B [H2LeafB],MAKE,1,piece,"Spring steel; grade, heat treatment and fatigue life to qualify",0.1671579,H2LeafB,HOLD
+H2PadA,Reserve 2 | Rail drag friction pad A [H2PadA],MAKE,1,piece,"Friction material; oil friction, pressure and wear ratings to qualify",0.002784421618,H2PadA,HOLD
+H2PadB,Reserve 2 | Rail drag friction pad B [H2PadB],MAKE,1,piece,"Friction material; oil friction, pressure and wear ratings to qualify",0.002784421618,H2PadB,HOLD
 H2PortPlug,Reserve 2 | Port Plug [H2PortPlug],SPECIAL,1,piece,Steel,0.10909,H2PortPlug,HOLD
 H2Spigot,Reserve 2 | Spigot [H2Spigot],SPECIAL,1,piece,Steel,0.04103,H2Spigot,HOLD
-H2Spindle,Reserve 2 | Spindle [H2Spindle],SPECIAL,1,piece,Steel,94.99678,H2Spindle,HOLD
+H2Spindle,Reserve 2 | Upper integral six-key brake spindle [H2Spindle],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,95.00919996179,H2Spindle,HOLD
+H2URotor,Reserve 2 | Upper floating splined rotor [H2URotor],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.402659878109,H2URotor,HOLD
 H2TrackA,Reserve 2 | Flat Drag Strip A [H2TrackA],MAKE,1,piece,Steel,2.47218,H2TrackA,HOLD
 H2TrackB,Reserve 2 | Flat Drag Strip B [H2TrackB],MAKE,1,piece,Steel,2.47218,H2TrackB,HOLD
 H2UBridge,Reserve 2 | U Bridge [H2UBridge],SPECIAL,1,piece,Steel,0.75229,H2UBridge,HOLD
@@ -1396,7 +1332,9 @@ H2UJamB,Reserve 2 | U Jam B [H2UJamB],SPECIAL,1,piece,Steel,0.0531,H2UJamB,HOLD
 H2UKeeper,Reserve 2 | U Keeper [H2UKeeper],SPECIAL,1,piece,Steel,0.01865,H2UKeeper,HOLD
 H2USetA,Reserve 2 | U Set A [H2USetA],SPECIAL,1,piece,Steel,0.16801,H2USetA,HOLD
 H2USetB,Reserve 2 | U Set B [H2USetB],SPECIAL,1,piece,Steel,0.16801,H2USetB,HOLD
-H2UShoe,Reserve 2 | Upper Friction Seat [H2UShoe],MAKE,1,piece,Steel,2.45495,H2UShoe,HOLD
+H2UShoe,Reserve 2 | Upper vented pressure shoe [H2UShoe],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,1.335753933789,H2UShoe,HOLD
+H2UStator,Reserve 2 | Upper floating reaction plate [H2UStator],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.233534809916,H2UStator,HOLD
+H2UPlateStop,Reserve 2 | Upper tab retaining ring [H2UPlateStop],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.023240999796,H2UPlateStop,HOLD
 H2UStudA,Reserve 2 | U Stud A [H2UStudA],SPECIAL,1,piece,Steel,0.61024,H2UStudA,HOLD
 H2UStudB,Reserve 2 | U Stud B [H2UStudB],SPECIAL,1,piece,Steel,0.61024,H2UStudB,HOLD
 HL7,Balanced Fit Liner Guide Bushing,SPECIAL,1,piece,Bronze,8.15122,HL7,HOLD
@@ -1416,7 +1354,7 @@ K105,Restraint 1 | Short Lead Transfer Pin,SPECIAL,1,member,Steel,2.20458,K105,H
 K106,Home | Receiver With Twin Optical Ports,SPECIAL,1,member,Steel,8.9946,K106,HOLD
 K108,Reserve 1 | Lower [K108],SPECIAL,1,piece,Steel,17.45902,K108,HOLD
 K109,Reserve 1 | Upper [K109],SPECIAL,1,piece,Steel,17.57414,K109,HOLD
-K201,Reserve 2 | Full Travel Receiver [K201],SPECIAL,1,piece,Steel,345.59003,K201,HOLD
+K201,Reserve 2 | Full travel receiver with local bolt relief [K201],MAKE,1,piece,Steel; existing receiver material to verify,344.509654180948,K201,HOLD
 K205,Restraint 2 | Transport Pin,SPECIAL,1,member,Steel,1.73401,K205,HOLD
 LA01,Cap Screw M1p2 Trial 1 A [LA01],SPECIAL,1,piece,Steel,0.05996,LA01,HOLD
 LA02,Cap Screw M1p2 Trial 2 A [LA02],SPECIAL,1,piece,Steel,0.05996,LA02,HOLD

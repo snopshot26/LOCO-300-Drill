@@ -1,46 +1,51 @@
-![LOCO 300 two-stage rover drill mounted in the original chassis. G18 design for 735 mm of travel, a 300 mm depth target and a 24 V supply.](Assembly.png)
+![LOCO 300 on the rover. G19 two-stage science drill, 735 mm of feed travel, 300 mm target depth and 24 V supply.](Assembly.png)
 
 [**FreeCAD assembly**](LOCO-300.FCStd) · [**STEP + STL**](Drill-STEP.zip) · [**Parts list**](Parts.csv) · [**Engineering guide**](engineering/README.md) · [**Verification**](verification/README.md)
 
-The LOCO 300 drill retracts above the rover’s underside for driving. Two feed stages lower the original auger through the chassis. A hopper and rake route soil to two removable sample receivers, each with a weighing station at home.
+LOCO 300 carries a soil auger above the rover’s belly during transport. Two slides lower it through the chassis opening. The tube guides soil up the auger to a hopper, where a rake directs the sample into one of two removable receivers. Each receiver has a weighing station at the retracted position.
 
 > [!WARNING]
-> **G18 is a digital prototype for design review.** The emergency brake failed all 120 cases in each simulated oil condition. Fabrication, powered operation and installation remain on hold. No hardware tests have been completed.
+> **G19 is a digital prototype. Fabrication, installation and powered operation remain on hold.** With immediate oil replenishment, the reserve brake failed 21 of 120 cases at the reference step and 16 at every step tested. The cassette sensors also gave four false permissive indications in a separate logic check. No hardware tests have been completed.
 
-## From transport to drilling depth
+## From transport to 300 mm depth
 
-![Animated CAD side view. The outer slide moves 365 mm, then the inner carriage travels up to 370 mm. The soil surface is 358.51 mm below the belly.](engineering/Feed.gif)
+![CAD animation of the outer slide extending 365 mm and the inner carriage extending another 370 mm. The auger retracts above the belly.](engineering/Feed.gif)
 
-The auger starts **27.50 mm above the belly**. With 358.51 mm of ground clearance, the first 386.01 mm of travel bring its tip to the surface. A feed of **686.01 mm** places the tip 300 mm below that plane. The preview shows geometry only. Sample origin and recovery still need testing.
+The tip starts **27.50 mm above the belly**. With the belly 358.51 mm above level soil, contact occurs at **386.01 mm** of feed. Another 300 mm puts the tip at the design depth. The animation shows the geometry. Sample depth of origin and recovered mass still need measurement.
 
-| Design quantity | G18 value | Basis |
+| Geometric check | G19 | Design basis |
 | --- | ---: | --- |
-| Body opening | 150 × 200 mm | Adapters reach ten existing holes beyond the opening |
-| Lowest cutter clearance in transport | 18.56 mm | Above the belly in the home position |
-| Maximum tip depth | 348.99 mm | Full travel on the assumed level surface |
-| Estimated drill mass | 17.26 kg | Planning estimate before soil |
-| Estimated loaded mass | 18.34 kg | Includes 1.075 kg assumed soil |
+| Chassis opening | 150 × 200 mm | Adapters reach ten existing holes outside the opening |
+| Lowest cutter clearance at HOME | 18.56 mm | Measured above the belly in CAD |
+| Feed at target depth | 686.01 mm | First slide 365 mm, second slide 321.01 mm |
+| Maximum tip depth | 348.99 mm | Full feed at the assumed ground height |
+| Planned mass before soil | 17.27 kg | Allowances included, payload limit open |
+| Loaded model mass | 18.34 kg | Assumes 1.075 kg of soil across the system |
 
-## Review the assembly
+## Open the assembly
 
-| Open | What to inspect |
+| File | What to look for |
 | --- | --- |
-| [FreeCAD model](LOCO-300.FCStd) | The complete rover and **1,934 drill components**. Change **Feed** in **00 \| G18 travel preview \| HOLD** to inspect movement. |
-| [Exchange package](Drill-STEP.zip) | **1,931 STEP solids** and the original auger mesh for SOLIDWORKS. Import both in millimetres at the same origin. |
-| [Parts inventory](Parts.csv) | **1,705 entries** linked to the CAD tree by component ID. Includes grouped hardware and purchased assemblies. |
-| [Engineering guide](engineering/README.md) | Assembly views, CAD controls, manufacturing routes and mass assumptions. |
-| [Verification report](verification/README.md) | Reaction map, test conditions, numerical limits and unresolved cassette faults. |
+| [FreeCAD model](LOCO-300.FCStd) | Full rover reference and **1,952 drill components**. Change **Feed** in the G19 preview to inspect the motion. |
+| [STEP and auger STL](Drill-STEP.zip) | **1,949 solids** and the original auger mesh. Import both files at the same origin in millimetres. |
+| [Parts register](Parts.csv) | **1,643 entries** covering every drill ID, with quantities, materials and supply routes. |
+| [Engineering guide](engineering/README.md) | Section views, brake components, CAD controls, mass and drive assumptions. |
+| [Verification report](verification/README.md) | Reaction map, load histories, numerical sensitivity and unresolved failures. |
 
-## Emergency brake results
+## What changed in G19
 
-The same 120 failure cases were simulated under three friction conditions. Each case must pass both a steady load and a load reversal.
+Each reserve screw now has a three-interface brake pack at each end. Grooved faces and drain ports give trapped oil a path out. The new geometry also changes spring loading, nut retention and rail drag. See the [exploded view and load path](engineering/README.md#reserve-brake).
 
-| Condition | Cases accepted | Histories ending at the travel cutoff |
+The [G18 baseline](https://github.com/snopshot26/LOCO-300-Drill/tree/97322d3f1273dc1a71a248b8b8784b8b4af1af7f) failed all 120 cases in each oil condition. The G19 result depends on how quickly the oil returns.
+
+| Simulation at 2.5 µs steps | Cases meeting every criterion | Histories cut short |
 | --- | ---: | ---: |
 | Dry | 120 / 120 | 0 / 240 |
-| Oil on the brake faces | 0 / 120 | 207 / 240 |
-| Wider oil contamination | 0 / 120 | 234 / 240 |
+| Oil on brake faces | 120 / 120 | 0 / 240 |
+| Oil on faces, threads, rails and journals | 120 / 120 | 0 / 240 |
+| Wider contamination with limited oil replenishment | 120 / 120 | 0 / 240 |
+| Wider contamination with immediate oil replenishment | **99 / 120** | **42 / 240** |
 
-**8 mm is the simulation cutoff.** Stopping distance remains unknown for interrupted runs. [Inspect the 120 cases](verification/Brake-cases.csv) or [review the acceptance criteria](verification/README.md#acceptance-gates).
+Each case includes a steady load and a load reversal. **8 mm is a simulation cutoff.** The final stopping distance of interrupted runs is unknown. [Five integration steps](verification/README.md#time-step-sensitivity) show that peak loads remain sensitive to the calculation interval.
 
-The next design review must resolve emergency arrest and cassette sensing. Hardware qualification also requires the actual Maxon and gearbox, available branch current, chassis payload, sample retention and weighing accuracy.
+[Explore all 120 cases](verification/Brake-cases.csv) · [Read the acceptance criteria](verification/README.md#acceptance-gates) · [Review the outstanding decisions](verification/README.md#release-decisions)
