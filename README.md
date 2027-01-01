@@ -1,37 +1,46 @@
-# LOCO 300 | Two-stage rover drill
+![LOCO 300 two-stage rover drill mounted in the original chassis. G18 design for 735 mm of travel, a 300 mm depth target and a 24 V supply.](Assembly.png)
 
-**G18 · Mechanical design review · Build on hold**
+[**FreeCAD assembly**](LOCO-300.FCStd) · [**STEP + STL**](Drill-STEP.zip) · [**Parts list**](Parts.csv) · [**Engineering guide**](engineering/README.md) · [**Verification**](verification/README.md)
 
-The drill retracts above the underside of the rover for driving. Two feed stages lower the auger through the chassis opening. A hopper routes soil into two sample cassettes with separate weighing stations in the home position.
+The LOCO 300 drill retracts above the rover’s underside for driving. Two feed stages lower the original auger through the chassis. A hopper and rake route soil to two removable sample receivers, each with a weighing station at home.
 
-> The emergency brake failed every simulated oil-contamination case. Keep this assembly off the rover and unpowered. No physical tests have been performed.
+> [!WARNING]
+> **G18 is a digital prototype for design review.** The emergency brake failed all 120 cases in each simulated oil condition. Fabrication, powered operation and installation remain on hold. No hardware tests have been completed.
 
-![LOCO rover with the drill retracted](Assembly.png)
+## From transport to drilling depth
 
-## Open the model
+![Animated CAD side view. The outer slide moves 365 mm, then the inner carriage travels up to 370 mm. The soil surface is 358.51 mm below the belly.](engineering/Feed.gif)
 
-| File | Use |
+The auger starts **27.50 mm above the belly**. With 358.51 mm of ground clearance, the first 386.01 mm of travel bring its tip to the surface. A feed of **686.01 mm** places the tip 300 mm below that plane. The preview shows geometry only. Sample origin and recovery still need testing.
+
+| Design quantity | G18 value | Basis |
+| --- | ---: | --- |
+| Body opening | 150 × 200 mm | Adapters reach ten existing holes beyond the opening |
+| Lowest cutter clearance in transport | 18.56 mm | Above the belly in the home position |
+| Maximum tip depth | 348.99 mm | Full travel on the assumed level surface |
+| Estimated drill mass | 17.26 kg | Planning estimate before soil |
+| Estimated loaded mass | 18.34 kg | Includes 1.075 kg assumed soil |
+
+## Review the assembly
+
+| Open | What to inspect |
 | --- | --- |
-| [LOCO-300.FCStd](LOCO-300.FCStd) | Complete FreeCAD assembly with the rover, the original auger mesh and a travel preview. Tested in FreeCAD 26.3. |
-| [Drill-STEP.zip](Drill-STEP.zip) | Static drill for SOLIDWORKS and other CAD tools. Extract both files and import the STEP and STL in millimetres at the same origin. |
-| [Parts.csv](Parts.csv) | 1,705 inventory entries covering 1,934 drill components. Use the CAD IDs to locate each part. Blank masses are unknown. Procurement is on hold. |
+| [FreeCAD model](LOCO-300.FCStd) | The complete rover and **1,934 drill components**. Change **Feed** in **00 \| G18 travel preview \| HOLD** to inspect movement. |
+| [Exchange package](Drill-STEP.zip) | **1,931 STEP solids** and the original auger mesh for SOLIDWORKS. Import both in millimetres at the same origin. |
+| [Parts inventory](Parts.csv) | **1,705 entries** linked to the CAD tree by component ID. Includes grouped hardware and purchased assemblies. |
+| [Engineering guide](engineering/README.md) | Assembly views, CAD controls, manufacturing routes and mass assumptions. |
+| [Verification report](verification/README.md) | Reaction map, test conditions, numerical limits and unresolved cassette faults. |
 
-In FreeCAD, select **90 | Original LOCO rover - reference only** and press Space to hide the chassis. Select **00 | G18 travel preview | HOLD** and edit **Feed** under **Position**. Set it back to zero before saving.
+## Emergency brake results
 
-| Feed | Position |
-| ---: | --- |
-| 0 mm | Retracted. The cutter clears the underside by 18.56 mm. |
-| 365 mm | End of the first stage |
-| 686.01 mm | Auger tip about 300 mm below the assumed ground plane |
-| 735 mm | Full extension. The second stage adds 370 mm. |
+The same 120 failure cases were simulated under three friction conditions. Each case must pass both a steady load and a load reversal.
 
-The reference belly height is 358.51 mm. Maximum geometric tip depth is 348.99 mm on level ground. Actual sample depth and recovery remain unverified. The preview moves geometry only.
+| Condition | Cases accepted | Histories ending at the travel cutoff |
+| --- | ---: | ---: |
+| Dry | 120 / 120 | 0 / 240 |
+| Oil on the brake faces | 0 / 120 | 207 / 240 |
+| Wider oil contamination | 0 / 120 | 234 / 240 |
 
-The STEP contains 1,931 solids. U01 is the original open STL mesh and cannot provide a reliable solid volume. Two cable terminal envelopes, SP70 and SP71, appear only in FreeCAD.
+**8 mm is the simulation cutoff.** Stopping distance remains unknown for interrupted runs. [Inspect the 120 cases](verification/Brake-cases.csv) or [review the acceptance criteria](verification/README.md#acceptance-gates).
 
-## What still needs proof
-
-- **Emergency arrest.** In the same 120 simulated feed failures, the dry model passed 120, oil on the brake faces passed 0, and wider oil contamination passed 0. Each case includes a steady load and a reversal. The 8 mm simulation cutoff is not a stopping distance. The design needs a revised arrest mechanism and independent, guarded testing.
-- **Rover fit.** The main body fits the 150 × 200 mm opening. The adapters reach beyond it to ten existing chassis holes. Check the actual clearances, mounts and load path.
-- **Drive and payload.** Confirm the Maxon motor and gearbox, 24 V branch current limit, installed mass and allowable payload.
-- **Sampling.** Verify the 26/22 × 220 mm tube and auger on the actual parts. Resolve four false-ready latch indications and test soil transfer, sample separation, sealing and weighing to ±1 g.
+The next design review must resolve emergency arrest and cassette sensing. Hardware qualification also requires the actual Maxon and gearbox, available branch current, chassis payload, sample retention and weighing accuracy.
