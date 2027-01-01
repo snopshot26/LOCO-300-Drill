@@ -99,10 +99,10 @@ CB01,Grooved Receiver B,SPECIAL,1,member,PC,54.99467,CB01,HOLD
 CB12,Slotted Twin Land Slider B,SPECIAL,1,member,Steel,3.77883,CB12,HOLD
 CB13,Hook Saddle With Raised Rails B,SPECIAL,1,member,Al,6.8849,CB13,HOLD
 CB14,Keeper Saddle With Raised Rails B,SPECIAL,1,member,Al,7.9291,CB14,HOLD
-H1LowerJournal,Reserve 1 | Lower integral six-key brake journal [H1LowerJournal],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,7.233614686858,H1LowerJournal,HOLD
-H1LRotor,Reserve 1 | Lower floating splined rotor [H1LRotor],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.402659878109,H1LRotor,HOLD
-H2LowerJournal,Reserve 2 | Lower integral six-key brake journal [H2LowerJournal],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,4.995349060066,H2LowerJournal,HOLD
-H2LRotor,Reserve 2 | Lower floating splined rotor [H2LRotor],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.402659878109,H2LRotor,HOLD
+H1LowerJournal,Reserve 1 | Lower journal with twelve ports [H1LowerJournal],MAKE,1,piece,"Steel. Grade, finishing and oil performance pending.",7.226674186558,H1LowerJournal,HOLD
+H1LRotor,Reserve 1 | Lower two-wave splined rotor [H1LRotor],MAKE,1,piece,"Steel. Grade, finishing and oil performance pending.",0.388671452160,H1LRotor,HOLD
+H2LowerJournal,Reserve 2 | Lower journal with twelve ports [H2LowerJournal],MAKE,1,piece,"Steel. Grade, finishing and oil performance pending.",4.989240885310,H2LowerJournal,HOLD
+H2LRotor,Reserve 2 | Lower two-wave splined rotor [H2LRotor],MAKE,1,piece,"Steel. Grade, finishing and oil performance pending.",0.388671461134,H2LRotor,HOLD
 CA08,Cartridge A | Cover Screw 1,BUY,1,screw,Steel,0.88664,CA08,HOLD
 CA09,Cartridge A | Cover Screw 2,BUY,1,screw,Steel,0.88664,CA09,HOLD
 CA10,Cartridge A | Cover Screw 3,BUY,1,screw,Steel,0.88664,CA10,HOLD
@@ -1264,8 +1264,8 @@ H1LKeeper,Reserve 1 | L Keeper [H1LKeeper],SPECIAL,1,piece,Steel,0.01865,H1LKeep
 H1LLiner,Reserve 1 | L Liner [H1LLiner],SPECIAL,1,piece,Bronze,0.0204,H1LLiner,HOLD
 H1LSetA,Reserve 1 | L Set A [H1LSetA],SPECIAL,1,piece,Steel,0.26358,H1LSetA,HOLD
 H1LSetB,Reserve 1 | L Set B [H1LSetB],SPECIAL,1,piece,Steel,0.26358,H1LSetB,HOLD
-H1LShoe,Reserve 1 | Lower vented pressure shoe [H1LShoe],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,1.308032426044,H1LShoe,HOLD
-H1LStator,Reserve 1 | Lower floating reaction plate [H1LStator],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.233534809916,H1LStator,HOLD
+H1LShoe,Reserve 1 | Lower vented reaction shoe [H1LShoe],MAKE,1,piece,"Steel. Grade, finishing and oil performance pending.",1.326520598179,H1LShoe,HOLD
+H1LStator,Reserve 1 | Lower floating reaction plate [H1LStator],MAKE,1,piece,"Steel. Grade, finishing and oil performance pending.",0.236329209367,H1LStator,HOLD
 H1LPlateStop,Reserve 1 | Lower tab retaining ring [H1LPlateStop],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.023240999796,H1LPlateStop,HOLD
 H1LStudA,Reserve 1 | L Stud A [H1LStudA],SPECIAL,1,piece,Steel,0.70885,H1LStudA,HOLD
 H1LStudB,Reserve 1 | L Stud B [H1LStudB],SPECIAL,1,piece,Steel,0.70885,H1LStudB,HOLD
@@ -1280,8 +1280,8 @@ H1PadA,Reserve 1 | Rail drag friction pad A [H1PadA],MAKE,1,piece,"Friction mate
 H1PadB,Reserve 1 | Rail drag friction pad B [H1PadB],MAKE,1,piece,"Friction material; oil friction, pressure and wear ratings to qualify",0.001668281669,H1PadB,HOLD
 H1PortPlug,Reserve 1 | Port Plug [H1PortPlug],SPECIAL,1,piece,Steel,0.10684,H1PortPlug,HOLD
 H1Spigot,Reserve 1 | Spigot [H1Spigot],SPECIAL,1,piece,Steel,0.04103,H1Spigot,HOLD
-H1Spindle,Reserve 1 | Upper integral six-key brake spindle [H1Spindle],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,94.953378651169,H1Spindle,HOLD
-H1URotor,Reserve 1 | Upper floating splined rotor [H1URotor],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.402659878109,H1URotor,HOLD
+H1Spindle,Reserve 1 | Upper spindle with twelve ports [H1Spindle],MAKE,1,piece,"Steel. Grade, finishing and oil performance pending.",94.950183616097,H1Spindle,HOLD
+H1URotor,Reserve 1 | Upper two-wave splined rotor [H1URotor],MAKE,1,piece,"Steel. Grade, finishing and oil performance pending.",0.388670324268,H1URotor,HOLD
 H1TrackA,Reserve 1 | Flat Drag Strip A [H1TrackA],MAKE,1,piece,Steel,2.4264,H1TrackA,HOLD
 H1TrackB,Reserve 1 | Flat Drag Strip B [H1TrackB],MAKE,1,piece,Steel,2.4264,H1TrackB,HOLD
 H1UBridge,Reserve 1 | U Bridge [H1UBridge],SPECIAL,1,piece,Steel,0.75229,H1UBridge,HOLD
@@ -1291,8 +1291,8 @@ H1UJamB,Reserve 1 | U Jam B [H1UJamB],SPECIAL,1,piece,Steel,0.0531,H1UJamB,HOLD
 H1UKeeper,Reserve 1 | U Keeper [H1UKeeper],SPECIAL,1,piece,Steel,0.01865,H1UKeeper,HOLD
 H1USetA,Reserve 1 | U Set A [H1USetA],SPECIAL,1,piece,Steel,0.16801,H1USetA,HOLD
 H1USetB,Reserve 1 | U Set B [H1USetB],SPECIAL,1,piece,Steel,0.16801,H1USetB,HOLD
-H1UShoe,Reserve 1 | Upper vented pressure shoe [H1UShoe],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,1.308099943596,H1UShoe,HOLD
-H1UStator,Reserve 1 | Upper floating reaction plate [H1UStator],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.233534809916,H1UStator,HOLD
+H1UShoe,Reserve 1 | Upper vented reaction shoe [H1UShoe],MAKE,1,piece,"Steel. Grade, finishing and oil performance pending.",1.326556068928,H1UShoe,HOLD
+H1UStator,Reserve 1 | Upper floating reaction plate [H1UStator],MAKE,1,piece,"Steel. Grade, finishing and oil performance pending.",0.236329209367,H1UStator,HOLD
 H1UPlateStop,Reserve 1 | Upper tab retaining ring [H1UPlateStop],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.023240999796,H1UPlateStop,HOLD
 H1UStudA,Reserve 1 | U Stud A [H1UStudA],SPECIAL,1,piece,Steel,0.65336,H1UStudA,HOLD
 H1UStudB,Reserve 1 | U Stud B [H1UStudB],SPECIAL,1,piece,Steel,0.65336,H1UStudB,HOLD
@@ -1305,8 +1305,8 @@ H2LKeeper,Reserve 2 | L Keeper [H2LKeeper],SPECIAL,1,piece,Steel,0.01865,H2LKeep
 H2LLiner,Reserve 2 | L Liner [H2LLiner],SPECIAL,1,piece,Bronze,0.0204,H2LLiner,HOLD
 H2LSetA,Reserve 2 | L Set A [H2LSetA],SPECIAL,1,piece,Steel,0.24235,H2LSetA,HOLD
 H2LSetB,Reserve 2 | L Set B [H2LSetB],SPECIAL,1,piece,Steel,0.24235,H2LSetB,HOLD
-H2LShoe,Reserve 2 | Lower vented pressure shoe [H2LShoe],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,1.390994396625,H2LShoe,HOLD
-H2LStator,Reserve 2 | Lower floating reaction plate [H2LStator],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.233534809916,H2LStator,HOLD
+H2LShoe,Reserve 2 | Lower vented reaction shoe [H2LShoe],MAKE,1,piece,"Steel. Grade, finishing and oil performance pending.",1.409482568764,H2LShoe,HOLD
+H2LStator,Reserve 2 | Lower floating reaction plate [H2LStator],MAKE,1,piece,"Steel. Grade, finishing and oil performance pending.",0.236329209367,H2LStator,HOLD
 H2LPlateStop,Reserve 2 | Lower tab retaining ring [H2LPlateStop],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.023240999796,H2LPlateStop,HOLD
 H2LStudA,Reserve 2 | L Stud A [H2LStudA],SPECIAL,1,piece,Steel,0.56715,H2LStudA,HOLD
 H2LStudB,Reserve 2 | L Stud B [H2LStudB],SPECIAL,1,piece,Steel,0.56715,H2LStudB,HOLD
@@ -1321,8 +1321,8 @@ H2PadA,Reserve 2 | Rail drag friction pad A [H2PadA],MAKE,1,piece,"Friction mate
 H2PadB,Reserve 2 | Rail drag friction pad B [H2PadB],MAKE,1,piece,"Friction material; oil friction, pressure and wear ratings to qualify",0.002784421618,H2PadB,HOLD
 H2PortPlug,Reserve 2 | Port Plug [H2PortPlug],SPECIAL,1,piece,Steel,0.10909,H2PortPlug,HOLD
 H2Spigot,Reserve 2 | Spigot [H2Spigot],SPECIAL,1,piece,Steel,0.04103,H2Spigot,HOLD
-H2Spindle,Reserve 2 | Upper integral six-key brake spindle [H2Spindle],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,95.00919996179,H2Spindle,HOLD
-H2URotor,Reserve 2 | Upper floating splined rotor [H2URotor],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.402659878109,H2URotor,HOLD
+H2Spindle,Reserve 2 | Upper spindle with twelve ports [H2Spindle],MAKE,1,piece,"Steel. Grade, finishing and oil performance pending.",95.006004926746,H2Spindle,HOLD
+H2URotor,Reserve 2 | Upper two-wave splined rotor [H2URotor],MAKE,1,piece,"Steel. Grade, finishing and oil performance pending.",0.388670324269,H2URotor,HOLD
 H2TrackA,Reserve 2 | Flat Drag Strip A [H2TrackA],MAKE,1,piece,Steel,2.47218,H2TrackA,HOLD
 H2TrackB,Reserve 2 | Flat Drag Strip B [H2TrackB],MAKE,1,piece,Steel,2.47218,H2TrackB,HOLD
 H2UBridge,Reserve 2 | U Bridge [H2UBridge],SPECIAL,1,piece,Steel,0.75229,H2UBridge,HOLD
@@ -1332,8 +1332,8 @@ H2UJamB,Reserve 2 | U Jam B [H2UJamB],SPECIAL,1,piece,Steel,0.0531,H2UJamB,HOLD
 H2UKeeper,Reserve 2 | U Keeper [H2UKeeper],SPECIAL,1,piece,Steel,0.01865,H2UKeeper,HOLD
 H2USetA,Reserve 2 | U Set A [H2USetA],SPECIAL,1,piece,Steel,0.16801,H2USetA,HOLD
 H2USetB,Reserve 2 | U Set B [H2USetB],SPECIAL,1,piece,Steel,0.16801,H2USetB,HOLD
-H2UShoe,Reserve 2 | Upper vented pressure shoe [H2UShoe],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,1.335753933789,H2UShoe,HOLD
-H2UStator,Reserve 2 | Upper floating reaction plate [H2UStator],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.233534809916,H2UStator,HOLD
+H2UShoe,Reserve 2 | Upper vented reaction shoe [H2UShoe],MAKE,1,piece,"Steel. Grade, finishing and oil performance pending.",1.354210059122,H2UShoe,HOLD
+H2UStator,Reserve 2 | Upper floating reaction plate [H2UStator],MAKE,1,piece,"Steel. Grade, finishing and oil performance pending.",0.236329209367,H2UStator,HOLD
 H2UPlateStop,Reserve 2 | Upper tab retaining ring [H2UPlateStop],MAKE,1,piece,Steel; friction grade and heat treatment to qualify,0.023240999796,H2UPlateStop,HOLD
 H2UStudA,Reserve 2 | U Stud A [H2UStudA],SPECIAL,1,piece,Steel,0.61024,H2UStudA,HOLD
 H2UStudB,Reserve 2 | U Stud B [H2UStudB],SPECIAL,1,piece,Steel,0.61024,H2UStudB,HOLD

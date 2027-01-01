@@ -1,0 +1,3 @@
+Study,Test,Cohort,Step_us,CasePairs,Accepted,CompletedPairs,EarlyHistories,Peak_N,MaxObservedTravel_mm,DownRoom_mm,UpRoom_mm,PeakCase,TravelCase,RejectedCases,Physical,Release
+Guard20,J12HHH,InstantRewet,0.625,120,120,120,0,847.9219774829438,1.8296268782126333,1.6703731217873667,2.378440243044941,47,83,,0,HOLD
+Guard20,J12HHH,InstantRewet,0.3125,120,120,120,0,846.8858222504783,1.8298058160937394,1.6701941839062606,2.3785783601200734,47,83,,0,HOLD

@@ -1,0 +1,37 @@
+ID,Owner role,Question,Record and units,Evidence needed,Interfaces,State,Measured value,Uncertainty,Date,Instrument and calibration,Trace or report,Reviewer,Decision
+M01,Drives,Existing Maxon and gearhead,"Manufacturer ID, reduction, encoder and brake options",Photograph both labels and match controlled data sheets.,U31,OPEN,,,,,,,HOLD
+M02,Mechanical,Output shaft and register,"mm, runout, key and thread",Record fit and support geometry from actual interfaces.,U28 U29 U31 U32,OPEN,,,,,,,HOLD
+M03,Drives,Rotation capability,"V, A, rpm, N·m, duty and thermal limits",Obtain the continuous and transient operating map with the selected gearbox.,U31,OPEN,,,,,,,HOLD
+M04,Mechanical,Original auger,"mm, runout, helix hand and actual mass in g","Inspect the retained part including tip, shank and first full edge.",U01,OPEN,,,,,,,HOLD
+M05,Mechanical,Original tube,"OD, ID, length, straightness in mm and mass in g",Record straightness and the full swept clearance to the actual auger.,U02,OPEN,,,,,,,HOLD
+M06,Materials,Retained tooling,"Alloy, hardness, coatings, service history",Record material evidence and damage with dated photographs.,U01 U02,OPEN,,,,,,,HOLD
+M07,Rover integration,Opening and ten attachment axes,"XYZ, diameter, edge distance and access in mm",Survey chassis datums and approve or redesign the adapter envelope.,MBL MBR MFL MFR MRL MRR,OPEN,,,,,,,HOLD
+M08,Rover integration,Belly edge and supports,"Thickness in mm, alloy, section and restraint",Inspect substrate and backing. Verify a retained load path if clamp force is lost.,Frame,OPEN,,,,,,,HOLD
+M09,Rover integration,Belly height,"mm for loaded terrain, suspension and tilt cases",Measure the operating range from local soil to the belly datum. Recalculate depth.,S1 S2,OPEN,,,,,,,HOLD
+M10,Rover integration,Service space,mm at HOME and throughout stroke,"Survey roof allowance, fastener tools, electronics, wheels and removable parts.",Frame,OPEN,,,,,,,HOLD
+M11,Rover integration,Science rover without drill,kg and remaining payload allowance,Weigh the competition configuration with its real battery and payloads.,Rover,OPEN,,,,,,,HOLD
+M12,Rover integration,Wheel reactions,"N per wheel, attitude, support and module position",Derive the stability margin over the defined terrain and thrust envelope.,Rover,OPEN,,,,,,,HOLD
+M13,Electrical,Real 24 V bus,"Minimum, maximum, ripple and recovery in V","Supply records for simultaneous loads, transients and battery limits.",N10 N20,OPEN,,,,,,,HOLD
+M14,Electrical,Drill branch,"A continuous, surge and duration, protection curve","Approve a branch budget, isolation, return path and cable rating.",N10 N11 N20 N21,OPEN,,,,,,,HOLD
+M15,Controls,Stop and supervision,"Circuit IDs, states, ms to safe response, fault coverage","Review the complete power-off path, feedback and restart prevention separately from commands.",F108 F208,OPEN,,,,,,,HOLD
+M16,Manufacturing,Process capability,"Size error, finish, material stock and inspection uncertainty","Assess CNC, printed parts and specialist processes against each critical feature.",Manufacturing,OPEN,,,,,,,HOLD
+M17,Science,Soil and conditions,"Moisture, grading, bulk density, stones and temperature",Identify each test lot and define the range of competition soils.,U01 U02,OPEN,,,,,,,HOLD
+M18,Science,Drilling load history,"Thrust N, torque N·m, feed mm/s, rpm and duration",Obtain synchronized traces from an approved fixture over representative material.,U01 U31,OPEN,,,,,,,HOLD
+M19,Science,Depth origin and transfer,"Depth mm, recovered g by layer and losses","Use a traceable layered sample. Reconcile both receivers, reject, spoil and retained material.",U01 CA01 CB01 D14 E01,OPEN,,,,,,,HOLD
+M20,Systems,Operating and life cycle,"Time window, cycles, duty, distance, thermal recovery","Approve the cycle budget, service interval and accumulated life requirement.",System,OPEN,,,,,,,HOLD
+M21,Metrology,Net sample mass,"Error g, repeatability, temperature and tilt in degrees","Calibrate both receivers including tare, docking variation, side loads and uncertainty against the 1 g target.",CA01 CB01,OPEN,,,,,,,HOLD
+M22,Safety,Retention and arrest,"Travel mm, force N, torque N·m, velocity and time","Review independent containment, dynamic capacity, single faults, oil and instrumented records. Cross-check B01 through B08.",H1 H2 F108 F208,OPEN,,,,,,,HOLD
+M23,Procurement,Availability and traceability,"Supplier, variant, lead time, cost, lot and certificates",Obtain comparable budget and reliability options with approved substitutions. No purchase release.,Parts.csv,OPEN,,,,,,,HOLD
+M24,Science,Cross-contamination target,Approved mass fraction and limit of detection,"Define allowable transfer before assessing A to B, B to A, bypass and residual carryover.",CA01 CB01 D06,OPEN,,,,,,,HOLD
+B01,Safety,Independent restraint,"Architecture, retained interfaces and fault analysis","Demonstrate independence from the primary drive, reserve nuts and common oil ingress. Require approved guarded test plan.",S1 S2,OPEN,,,,,,,HOLD
+B02,Metrology,Working clearances,"µm, runout and temperature","Record all three gaps, free saddle profile, tab play and retainer allowance at every pack.",H1U H1L H2U H2L,OPEN,,,,,,,HOLD
+B03,Metrology,Spring and capture response,"N versus mm, loading and unloading, lash and endplay","Measure each full spring stack and both captured nuts including reversal, settling and uncertainty.",H1NutCap H2NutCap,OPEN,,,,,,,HOLD
+B04,Brakes,Lower-journal traction,"N·mm versus time, speed and axial slip","Measure dry and oil-exposed behavior in both directions. Compare 0.382, 0.573 and 0.764 N·mm pure rotation models.",H1LPlunger H2LPlunger,OPEN,,,,,,,HOLD
+B05,Brakes,Release and return,"ms, residual pull, force N, current A, temperature","Resolve spring clearance, hot pull-in, release, delayed engagement and drag against the modeled 15 plus 2 ms timing.",H1LPlunger H2LPlunger,OPEN,,,,,,,HOLD
+B06,Brakes,Oil film at three contacts,"Oil ID, viscosity, temperature, normal impulse N·s and friction","Characterize delay, refill, blocked drains and repeatability. Keep transient evidence for all three faces.",H1 H2,OPEN,,,,,,,HOLD
+B07,Safety,Connected-drive power loss,"mm, mm/s, N, dynamic N·m, J and ms","Require independent review of connected axes, loss of each brake, both ineffective, retained inertia and common causes.",F108 F208,OPEN,,,,,,,HOLD
+B08,Verification,Requalification,"Measurement set, model revision and failed-case register",Re-run all matrices with measured intervals. Resolve failed cases and numerical discrepancies. Record the independent decision.,G20,OPEN,,,,,,,HOLD
+I01,Controls,Cassette latch observation,"Truth table, disagreement and physical witness",Resolve false permissive indications and cable common causes before any motion credit.,CA01 CB01,OPEN,,,,,,,HOLD
+I02,Integration,Moving harness,"Clearance, radius, strain, connector access and cycle count",Verify the entire stroke and every bend in the actual routing. Virtual keepouts are not cables.,N10 N11 N20 N21 SP70 SP71,OPEN,,,,,,,HOLD
+I03,Systems,Installed moving mass,"kg for S1 including S2, S2 alone and the full module","Weigh both empty and loaded configurations. Include cabling, oil protection and retention hardware.",S1 S2,OPEN,,,,,,,HOLD
+I04,Manufacturing,Shop release,"Revision, datums, tolerances, grades, interfaces and inspection","Require controlled individual drawings, supplier evidence, assembly and inspection approvals before release.",All parts,OPEN,,,,,,,HOLD

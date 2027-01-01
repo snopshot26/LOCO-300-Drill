@@ -1,67 +1,69 @@
-# LOCO 300 engineering guide
+# G20 · Mechanical review
 
-[Overview](../README.md) · [FreeCAD](../LOCO-300.FCStd) · [STEP + STL](../Drill-STEP.zip) · [Parts](../Parts.csv) · [Verification](../verification/README.md)
+[Overview](../README.md) · [Assembly](../LOCO-300.FCStd) · [Parts register](../Parts.csv) · [Verification](../verification/README.md)
 
-![Retracted drill, lower reserve brake, removable receivers with weighing stations and a longitudinal section of the auger inside the existing tube.](Components.png)
+![Retracted drill, lower pack, receivers, auger and tube](Components.png)
 
-The original auger, tube and Maxon drive remain in the design. Each feed stage has a drive screw and a separate reserve screw. The first slide carries the second, including the tool and sample mechanism. Views use different scales. The cutaway exposes the auger for review.
+[Team guide](Team-guide.pdf) · [Assembly drawings](../drawings/Assembly-interfaces.pdf) · [Brake sheets](../drawings/Brake-detail.pdf) · [Find a part](../drawings/README.md) · [Workshop review](Workshop-review.pdf)
 
-> [!WARNING]
-> **Design review only.** The brake loses control in 21 immediate-rewet cases. Independent arrest, sensor fault handling and structural capacity remain open. Keep fabrication, procurement, installation and power on hold.
+**Supporting records** are in [Evidence.zip](../verification/Evidence.zip). Within the archive, paths starting with `Checks` are relative to its root. Other mechanical study folders are under `Review/engineering`. The separate [lined plunger coupon](Journal-coupon.zip) is a proposed bench article.
 
-## Inspect the motion
+## Feed and collection
 
-1. Open [LOCO-300.FCStd](../LOCO-300.FCStd) in FreeCAD. The review file was checked in FreeCAD 26.3.
-2. To isolate the drill, select **90 | Original LOCO rover - reference only** and press **Space**.
-3. Select **00 | G19 feed preview | Engineering review**. In **Position**, edit **Feed**. Use the positions below to inspect the two slides.
-4. Return **Feed** to zero before saving a working copy.
+The first slide carries the second. Both travel along the feed axis. In FreeCAD, select **00 | G20 feed preview | Engineering review** and change **Feed** in **Position**. Toggle **90 | Original LOCO rover - reference only** with Space. Use a working copy and reset Feed to zero.
 
-| Feed | First slide | Second slide | Tip position |
+| Feed mm | Slide 1 mm | Slide 2 mm | Auger tip relative to level soil |
 | ---: | ---: | ---: | --- |
-| 0 mm | 0 mm | 0 mm | 27.50 mm above the belly |
-| 365 mm | 365 mm | 0 mm | 21.01 mm above the soil plane |
-| 386.01 mm | 365 mm | 21.01 mm | Surface contact |
-| 686.01 mm | 365 mm | 321.01 mm | 300 mm below the surface |
-| 735 mm | 365 mm | 370 mm | 348.99 mm below the surface |
+| 0 | 0 | 0 | 386.01 mm above |
+| 365 | 365 | 0 | 21.01 mm above |
+| 386.01 | 365 | 21.01 | Contact |
+| 686.01 | 365 | 321.01 | 300 mm below |
+| 735 | 365 | 370 | 348.99 mm below |
 
-The ground plane assumes 358.51 mm clearance under a level chassis. The preview sets slide positions only. It does not simulate soil cutting, gear motion or loaded deflection.
+The lowest cutter feature has 18.56 mm of nominal transport clearance above the belly. The model uses an assumed loaded ground clearance of 358.51 mm. Neither suspension movement nor cutting forces are applied in this preview.
 
-For SOLIDWORKS or another CAD system, extract [Drill-STEP.zip](../Drill-STEP.zip). Open **LOCO-300-Drill.step** and add **U01-Drill-Auger.stl** at the same origin in millimetres. The STEP carries 1,949 solids at HOME. U01 is an open mesh. Two terminal envelopes, SP70 and SP71, and the rover reference remain in FreeCAD.
+The retained auger U01 rotates inside U02, a 26 mm OD, 22 mm ID, 220 mm tube. The intended deep sample passes through the U05 expanding liner and U09–U11 transition. The U12 spindle, U13 upper flight and U14/U15 paddles feed the D01/D03/D06 selector. Its outlets serve receiver CA01, receiver CB01 or the D14 reject path. **E01 and SP03 collect surface spoil separately.** Material in that hopper cannot demonstrate a deep sample.
 
-## Mechanical interfaces
-
-Match **CAD IDs** in [Parts.csv](../Parts.csv) to the **Number** property under **Engineering** or **LOCO** in FreeCAD. Inspect **Route**, **MaterialHint** and **Disposition** where present.
-
-| Subsystem | IDs | Question for review |
-| --- | --- | --- |
-| Chassis | MBL, MBR, MFL, MFR, MRL, MRR | The moving tool uses the 150 × 200 mm opening. Can the surrounding volume accept the adapters that reach ten existing holes beyond its edges? |
-| Feed | F101/F112, F201/F212 | Do the screw leads, nut flats, supports and access match the chosen drives? |
-| Reserve | H1Spindle/H1LeadNut, H2Spindle/H2LeadNut | Can the Tr6×3(P1) nuts retain the carriage in both axial directions at the assumed play? |
-| Soil transfer | U01, U02, E01, SP03, D03 | Can the auger and Ø26/22 × 220 mm tube deliver material through the hopper, rake and chute without fallback or mixing? |
-| Receivers | CA01/CB01, CA20/CB20 | Do the cassettes seal independently and transfer their full weight to the TAL221 stations at HOME? |
-| Power | U31, F1DB/F2DB, N10/N11/N20/N21 | Which Maxon motor and gearbox are installed, and how much current is available on the 24 V branch? |
-
-The chassis model is unchanged. **The mounting brackets extend outside the requested opening.** Team approval of the interface and a physical fit check remain open. The sample goals of more than 100 g from deep soil and ±1 g weighing accuracy also remain open.
+At HOME the two TAL221 stations are intended to weigh removable receivers. Verify the actual Maxon variant U31, sample origin, material falling back down the tube, more than 100 g retained, separation between receivers and 1 g accuracy under rover conditions. The first full cutting edge is about 19.86 mm above the tip. At the 300 mm tip position it is only 280.14 mm deep.
 
 ## Reserve brake
 
-![H1 lower pack exploded along the shaft. The journal, retainer, tabbed plate, splined rotor and pressure shoe are shown with their CAD IDs.](Brake.png)
+![Exploded H1 lower pack with matching CAD IDs](Brake.png)
 
-If the primary load path is lost, motion of a captured nut can backdrive the reserve screw. Axial movement takes up the clearance at one end. The journal and splined rotor turn with the screw. The tabbed reaction plate and shoe transfer braking torque to the support. Reversing the load brings the opposite pack into play.
+A captured nut backdrives a separate Tr6×3(P1) screw after loss of its normal drive path. Axial movement closes an end pack. The journal face and splined rotor rotate with the screw. A tabbed stator and the pressure shoe react torque to the support. The opposite pack serves reversed loading. The lower radial plunger has its own spring and electromagnetic release. Its torque and the friction of the rail pads matter to arrest. Losing a reserve nut breaks this load path.
 
-| Feature | G19 model | Review concern |
+[Four individual pack STEP files](Brake-packs.zip) contain five inspection solids per pack in HOME coordinates. H1 and H2 are the stages, U and L the upper and lower ends. Each file includes the rotor, spindle or lower journal, stator, reaction shoe and plate stop. Springs, supports and fasteners remain in the [full assembly](../LOCO-300.FCStd).
+
+| Interface | Nominal geometry or input | Verification needed |
 | --- | --- | --- |
-| Four end packs | Three friction interfaces per end, 4.50 mm effective radius | The 0.075 mm total gap per end assumes three nominal 0.025 mm gaps. The floating parts can redistribute them. |
-| Spring stacks | 24 / 24 discs on stage 1, 21 / 15 on stage 2 | Groups of three in parallel, with 8 / 8 and 7 / 5 groups in series. The model starts at 20% of reference deflection. |
-| Drainage | Seven annular grooves and 24 radial channels per grooved face, 0.14 mm wide × 0.10 mm deep | Six axial ports and six radial ports per pack. The passages and thin covers need manufacturing and strength checks. |
-| Nut retention | H1NutCap and H2NutCap, two M2.5 fasteners per cap | The model allows 0.020 mm total nut lost motion and 0.0072 mm equivalent reversal play in the coupling. Actual fits remain unknown. |
-| Working land | 22.905 mm² at each of 12 interfaces | The 850 N calculation gives 37.11 MPa mean pressure. Local edge and key stresses can be much higher. |
+| Saddle | 0.652 mm body, 0.040 mm free wave, 0.692 mm envelope, 5.65 mm outer radius | Waviness, thickness, runout, keyway radii, residual stress and contact under torque |
+| Floating stator | 0.582 mm thick. Both faces grooved. Minimum web between opposed grooves 0.382 mm | Local bending, loaded flatness, tab retention and wear |
+| Working stack | 0.582 + 0.692 + 3 × 0.017 = 1.325 mm per end | Three gap minima and a further 0.020 mm retainer allowance |
+| Grooves | Seven rings plus 36 radial channels per patterned face, 0.140 mm wide and 0.100 mm deep | Minimum remaining radial land width 0.10875 mm. Check burrs, edge break and blockage |
+| Vents | Twelve Ø0.450 mm cap bores on radius 3.475 mm and six Ø0.400 mm radial shoe outlets per end | Nominal radial bore-to-land separation 0.10 mm. Residual wall strength and fluid access remain open |
+| Spring stacks | 24 and 24 discs on stage 1, 21 and 15 on stage 2. Three discs in parallel per group. Groups in series 8, 8, 7 and 5 | Model starts at 20% of free cone travel. Measure complete loading and unloading curves for each assembled stack |
+| Captured nut | H1NutCap and H2NutCap, two M2.5 screws per cap | Assumed total lost motion 0.020 mm and equivalent coupling play 0.0072 mm. Verify engagement and retention under reversal |
+| Radial plunger | 5.80 mm journal radius and 0.11 mm release travel | Check actual wet torque, residual attraction and pull-in (`Journal/README.md`) |
 
-The [brake review](../verification/README.md#failure-sensitivity) identifies the load cases that still fail. The model takes no credit for an additional independent brake.
+A separate liner coupon study (`Journal/Coupon/README.md`) splits the plunger into a 0.20 mm crown, 0.02 mm bond allowance and backing. The trial retains a nominal spring clearance of only 0.000535 mm at its closest sampled point. The adhesive, retention, wear allowance and real clearance are unresolved. The mounted drill retains its original one-piece plunger.
 
-## Parts and mass
+The local saddle surface uses u = 0.616 + 0.020 + 0.020 (x² − z²) / 5.65² mm with local x,z in mm. The hub extends from 0.139 to 0.616 mm. Inspect the part origin and local orientation before using the relation. It defines review geometry only.
 
-The register has **1,643 rows covering 1,952 CAD IDs exactly once**. The fixed frame has 301 IDs, the first slide 551 and the second 1,100. G19 replaces 105 objects and adds 18. Grouping the 84 disc springs into four rows reduces the line count.
+### Contact and strength
+
+Net land area is 21.4436 mm² per working face after grooving. At 850 N the mean pressure for full contact would be 39.64 MPa. Partially seated edges can carry higher local pressures. The model uses 4.50 mm as the torque arm. Uniform-pressure and uniform-wear estimates give 4.8081 and 4.7395 mm. The smallest sampled FE reaction radius is 4.7329 mm. These comparisons do not guarantee that three friction interfaces are loaded equally.
+
+The rotor analysis (`Elastic/README.md`) uses idealized platens. Interpolating the M3 scalar results at 850 N gives 0.040043985 mm closure and 272.71 MPa peak von Mises stress. The closure path reaches **283.83 MPa earlier**, near 0.0392 mm closure. Peak stress changes by 4.0% from M2 to M3. Four independent CalculiX checks reproduced selected M2 force states using the same contact sets. Yield, fatigue, torque superposition, impact, grooved supports, attachments and material grade remain unqualified. See elastic release review (`Elastic/RELEASE_REVIEW.md`) and oil-path assumptions (`Oil-path/README.md`).
+
+### CAD checks
+
+The mounted and separate native models carry the same 1,952 drill IDs and component shape hashes. The feed sweep includes 14 positions with the return to HOME, including 364.999, 365.000 and 365.001 mm on either side of the changeover. No invalid object appeared in that sequence. The HOME check (`Checks/Geometry/HOME.csv`) and pack-fit check (`Checks/Geometry/PackFits.csv`) found zero overlaps among 285 and 256 selected pairs. The full exchange readback (`Checks/Geometry/Step20.csv`) covers 1,949 solids. This scope leaves full tolerance, load, flexible-routing and assembly-access reviews open.
+
+## Shop and installation limits
+
+E01 and D03 are candidates for printed fit studies. Assess aluminum parts against the actual CNC capability. Treat the thin steel saddle, splines, return spring, vented shoes and wear surfaces as supplier and metrology reviews. No material substitution, heat treatment, surface finish, fastener torque or cutting program has been released.
+
+Use CAD IDs in [Parts.csv](../Parts.csv) to match **Number** in the native assembly. The register has 1,643 rows covering 1,952 IDs once. There are 301 fixed IDs, 551 on slide 1 and 1,100 on slide 2. The 84 disc springs are grouped by stack.
 
 | Route | Rows | Route | Rows | Route | Rows |
 | --- | ---: | --- | ---: | --- | ---: |
@@ -69,18 +71,6 @@ The register has **1,643 rows covering 1,952 CAD IDs exactly once**. The fixed f
 | RESERVE | 123 | FINISH | 52 | PROCESS | 45 |
 | KIT | 24 | REUSE | 3 | PRINT | 2 |
 
-Use **Quantity × Estimated mass (g)**. A kit may cover several IDs and counts once per listed unit. Disc spring rows give mass per piece. PRINT covers the E01 hopper and D03 chute. Material, supplier and process choices remain provisional.
+Quantity times listed unit mass gives 15.644 kg. U01 and U02 have blank masses. Several cable entries use zero placeholders. Planning mass including allowances is 17.266 kg. The ERC load assumption adds 1.075 kg across the system, giving 18.341 kg. Stage 1 moves 12.265 kg **including** the 5.986 kg of stage 2. Weigh each assembled stage and check the mass cases (`Checks/Loads/FinalMass.csv`) before replacing those inputs.
 
-| Basis | Mass | Contents |
-| --- | ---: | --- |
-| Register subtotal | 15.644 kg | U01 and U02 have blank masses. WB02, WH00 and WB37 have zero placeholders. |
-| Planning estimate | 17.266 kg | Includes allowances for unresolved items |
-| Loaded reference | 18.341 kg | Adds 1.075 kg of assumed soil distributed across the system |
-
-The loaded moving masses are **12.265 kg** for stage 1 and **5.986 kg** for stage 2. The first already includes the second. The rover’s payload limit, centre of gravity and actual retained sample mass require measurement.
-
-## Drive trade-off
-
-The stronger rail drag increases the modeled sliding work over six feed phases from 36.61 J to **61.50 J**. At an assumed 20 V at the drive, 70 °C and a 0.70 A winding limit, the loaded reference meets six of six feed calculations and peaks at **0.673 A**. At 0.65 A, three phases fail. The 17.0 / 8.5 kg moving-mass case also misses three phases at 0.70 A.
-
-Winding current describes the modeled feed motor. Sizing the battery branch still requires the actual motor and gearbox data, simultaneous loads, losses, thermal duty and the rover’s current limit.
+The surrounding adapters MBL, MBR, MFL, MFR, MRL and MRR reach beyond the window. The existing 2 mm edge has no verified independent retention. The actual frame must stay unchanged pending integration review. The dry-brake enclosure study (`Enclosure/README.md`) also finds insufficient room for a complete guard at the current posts. No oil protection or redundant catch is credited.

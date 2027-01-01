@@ -1,136 +1,101 @@
-# Brake and latch verification
+# Reserve arrest · G20 numerical verification
 
-[Overview](../README.md) · [Model](../LOCO-300.FCStd) · [Engineering guide](../engineering/README.md) · [120 cases](Brake-cases.csv)
+[Project](../README.md) · [Stress tests PDF](Stress-tests.pdf) · [120 cases](Brake-cases.csv) · [Summary](Summary.csv) · [Offline viewer](Offline-review.zip) · [Evidence and replay](Evidence.zip)
 
-**G19 · Numerical study · Hardware release on hold**
-
-Oil supply changes the prediction. When replenishment is limited, the brake meets all criteria in 120 cases at the reference step. When each unloaded pack immediately regains its full film, **21 cases fail**. The number of failures changes with the time step. No wet holding capacity has been demonstrated on hardware.
-
-## Reaction map
-
-![Estimated peak reactions in newtons for the limited-replenishment model. Orange corners mark the 21 cases that fail with immediate replenishment at a 2.5 microsecond time step.](Reactions.png)
-
-Read down a column to compare initial speeds at one tool load. A dash marks a locked companion stage. The outlined cell is **798.2 N** with both stages affected, stage 1 initially stationary, stage 2 at −10.3 mm/s and a −66 N load. Orange corners show failures under the second oil assumption. They do not mark a force exceedance in the displayed calculation.
+**Hardware status — HOLD.** All 120 pairs pass each of six reference conditions for the modeled loss of a drive path. A different fault with a connected drive still causes runaway motion. The calculations do not demonstrate a safe stop after arbitrary oil ingress.
 
 ## Reference results
 
-[Brake-cases.csv](Brake-cases.csv) contains one row per input combination. Each row covers five conditions and two load histories per condition. The table uses the common **2.5 µs** integration step. A case must satisfy all criteria under both histories.
-
-| CSV prefix | Cases accepted | Early histories | Highest observed reaction | Largest completed travel |
+| Condition at 2.5 µs | Accepted pairs | Incomplete histories | Peak reaction N | Maximum observed travel mm |
 | --- | ---: | ---: | ---: | ---: |
-| Dry | 120 / 120 | 0 / 240 | 775.283 N | 1.311 mm |
-| OilSeat | 120 / 120 | 0 / 240 | 767.309 N | 1.311 mm |
-| OilSystem | 120 / 120 | 0 / 240 | 795.421 N | 1.654 mm |
-| SlowFilm | 120 / 120 | 0 / 240 | 798.171 N | 1.932 mm |
-| InstantRewet | **99 / 120** | **42 / 240** | 792.322 N | See cutoff below |
+| Dry | 120 / 120 | 0 | 793.60 | 1.376 |
+| Oil on pack faces | 120 / 120 | 0 | 792.91 | 1.377 |
+| Oil on modeled reserve interfaces | 120 / 120 | 0 | 810.07 | 1.631 |
+| Limited refill, 0.060 N·s | 120 / 120 | 0 | 807.82 | 1.629 |
+| Immediate refill, 0.060 N·s | 120 / 120 | 0 | 807.76 | 1.629 |
+| Immediate refill, 0.080 N·s | 120 / 120 | 0 | 806.57 | 1.667 |
 
-**All 42 interrupted histories reached the 8 mm travel cutoff.** Force peaks for those histories cover only the simulated interval. Their stopping distance is unknown. The CSV leaves travel blank for an incomplete pair and records both end times. A smaller observed force alone gives no assurance of a stop.
+**Baseline comparison.** [G19 published review](https://github.com/snopshot26/LOCO-300-Drill/tree/b8ece3fa76c35be66d7c25a08892f8a917482d14) accepted 99/120 at 0.060 N·s with 42 histories interrupted. A correction splits a kinetic stop and possible reverse motion within one step before deciding whether static friction holds. Repeating the old geometry with this correction still gave 99/120 with 40 interruptions. G20 changes the pack, compliance and inertia. The improvement cannot be attributed solely to the solver correction. The identical case definitions and acceptance criteria were retained.
 
-| Mask | Primary paths lost | Input combinations | Immediate-rewet failures |
-| ---: | --- | ---: | ---: |
-| 1 | First stage | 24 | 2 |
-| 2 | Second stage | 24 | 2 |
-| 3 | Both stages | 72 | 17 |
+[![Peak forces in the 120 adverse refill cases](Reactions.png)](Brake-cases.csv)
 
-## Inputs and assumptions
+## How to check a result
 
-The loaded reference uses 12.265 kg on stage 1, including 5.986 kg on stage 2. Each failed stage begins at −10.3, 0 or +10.3 mm/s. The signed external load **Q** adds to gravity on the lowest active body. Positive acts down. Each velocity combination is evaluated at −200, −130, −100, −66, 0, +100, +200 and +300 N.
+1. Extract [Evidence.zip](Evidence.zip) to a clean folder. Start with `README.md`. Report paths below are relative to `Review/verification` unless they begin with `Checks` or `Review`.
+2. For the reference matrix, follow `Review/verification/Replay/README.md`. A Linux workstation with Python 3 and a C compiler can run both checks offline.
+3. Look up `Checks/Runs.csv` and `Checks/Raw-pairs.zip` to inspect a sensitivity or rejected case. `Checks/README.md` explains the full calculation commands. The retained-drive and alternate studies have separate methods and result files.
 
-- **Steady history** keeps Q for 0.50 s.
-- **Reversal history** keeps Q until 0.20 s, applies −200 N until 0.25 s and then +300 N through 0.50 s. Early termination can precede the reversal.
+## The 120 keys
 
-| Input | Dry | OilSeat | OilSystem and both film cases |
-| --- | ---: | ---: | ---: |
-| Face friction, sliding / static | 0.18 / 0.20 | 0.035 / 0.045 | 0.035 / 0.045 |
-| Thread friction coefficient | 0.100 | 0.100 | 0.065 |
-| Rail drag limit S1 / S2, N | 60 / 24 | 60 / 24 | 25.714 / 9.6 |
-| Journal drag, equivalent N per stage | 3.2 | 3.2 | 0.8 |
+Mask 1 means loss of the S1 drive path, mask 2 means S2 and mask 3 means both. An inactive stage is constrained. There are eight external loads in N, −200, −130, −100, −66, 0, 100, 200 and 300. Positive acts down in addition to gravity. Each active coordinate starts at −10.3, 0 or +10.3 mm/s. The key count is 8 × (3 + 3 + 9) = 120.
 
-The journal contribution starts after 15 ms and rises over 2 ms. Static and sliding rail limits are equal in this model. The coefficients, clearances, spring response and drag remain assumptions. No extra viscous damper is included.
+Each pair contains two 0.50 s histories. One keeps the initial load. The other steps to −200 N at 0.20 s and +300 N at 0.25 s. Every pair must satisfy all gates on both histories. The full reference run covers 1,440 histories. Each peak is the maximum screened reaction on any individual path over the pair. Unrelated peaks are never added.
 
-**SlowFilm** and **InstantRewet** delay friction by accumulating normal force over time. Each end requires **0.060 N·s** of normal impulse before full traction is available. Normal support remains active. SlowFilm assumes replenishment while unloaded at 0.10 MPa times the gross annular area, about 5.49 N equivalent. InstantRewet resets the unloaded end immediately.
-
-The delay approximates oil squeeze-out. A separate channel-flow calculation at 0.20 Pa·s gave 0.053–0.058 N·s to reach a 1 µm film under the selected drain assumptions. The motion model gives no braking credit for fluid torque and does not solve pressure or fluid transport during motion. Film thickness at traction onset, viscosity, outlet restrictions and resupply require measurement.
-
-## Acceptance gates
-
-| Gate | Each history must meet these checks |
+| Gate | Required result |
 | --- | --- |
-| Completion | Reach 0.50 s without model termination |
-| Path | Retain positive travel in both directions, stay within the spring deflection screen and keep the peak reaction ≤850 N |
-| Quiet | Last threshold crossings for motion and axial response at or before 0.48 s |
-| Still | Late speed <0.02 mm/s and drift <0.01 mm |
-| Balance | Final support and rotor residuals each <0.1 N, axial and lead-equivalent rotation speeds each <0.02 mm/s, shaft reserve ≥−0.01 N equivalent |
-| Accepted | Both histories complete and satisfy Path, Quiet, Still and Balance |
+| Complete | Both histories reach their horizon. Crossing the 8 mm numerical cutoff is a failure. An incomplete run gives no final stopping distance. |
+| Path | Peak ≤850 N, positive travel margin, spring compression within the 75% reference limit and no premature termination. Downward limits S1 3.5 mm, S2 7.5 mm. Upward 3.5 mm each. |
+| Quiet | Last motion and axial threshold crossings at or before 0.48 s. |
+| Still | Late peak speed below 0.02 mm/s and drift below 0.01 mm. The observation begins at 0.18 s for the steady history and 0.46 s for reversal. |
+| Balance | Final support and actuator residuals below 0.1 N, axial and lead-equivalent spin speeds below 0.02 mm/s and reserve at least −0.01 N equivalent. |
 
-The available travel is 3.5 mm up on either stage and 3.5 / 7.5 mm down on stages 1 / 2. The spring flag uses the solver’s 75% deflection check with an excess tolerance of 10⁻⁷. For a first-stage-only failure, the reaction of the carried stage is inferred from the mass ratio, reaction extrema and applied loads.
+The inherited Contact marker is diagnostic. It does not add an acceptance gate. Quiet alone can be true on a truncated run. Always check completion and the full decision. Raw sensitivity files retain partial maxima for failed histories. Only completed pairs have a reported travel in the interactive reference.
 
-Late observation starts at 0.18 s for the steady history and 0.46 s for the reversal. **All 21 rejected reference cases still report Quiet = 1** because early exit can bypass the observation period. Always read the acceptance flag and both end times. Energy error is a separate numerical diagnostic.
+### Assumptions with the largest influence
 
-## Reproduce the reference
+| Parameter | Dry | OilSeat | OilSystem and replenished variants |
+| --- | ---: | ---: | ---: |
+| Sliding / static face friction | 0.18 / 0.20 | 0.035 / 0.045 | 0.035 / 0.045 |
+| Thread friction | 0.100 | 0.100 | 0.065 |
+| S1 / S2 rail friction limits, N | 60 / 24 | 60 / 24 | 25.714 / 9.6 |
+| Lower journal, N equivalent per stage | 3.2 | 3.2 | 0.8 |
 
-The [offline review kit](Offline-review.zip) includes a browser viewer and the numerical model. Extract the ZIP and open **LOCO-G19.html** to inspect the assembly and compare individual cases. To rerun the reference on Linux, use Python 3.10 or newer and a C11 compiler in the extracted directory.
+Exact inputs (`Checks/Loads/FinalInputs.csv`) include 7,000 N/mm seat stiffness, 8,000 N/mm nut stiffness, the spring curves, masses and inertias. The radial journal contribution starts after an assumed 15 ms and rises over 2 ms. In the film variants the model withholds pack friction until normal-force impulse reaches the specified threshold. It gives no benefit from fluid torque. Immediate refill resets that surface after separation. Limited refill removes at most 5.4923 N·s per second of separation. The model has no fully coupled lubrication or temperature solution.
 
-```sh
-cd replay
-python3 replay.py --workers 2
-```
+The drainage calculation (`Review/engineering/Oil-path/README.md`) gives 0.063918 N·s nominal and 0.076072 N·s for the widest selected witness under its fluid and outlet assumptions. The 0.060 benchmark is below the nominal estimate. The 0.080 challenge exceeds these three selected estimates. Oil viscosity, entry, clogging, air, phase and wear can change the result. A separate 0.100 witness fails two pairs.
 
-A clean local run reproduced **1,200 histories** with **zero mismatches across 7,320 checked cells**. Those cells include 6,600 model outputs and 720 input or status fields. The comparison excludes the two archival decisions at 10 and 5 µs. See **results/verification.json** for differences from the reference. Matching results confirm that the calculations can be reproduced on that system. Physical performance remains untested.
+## Independent checks and resolution
 
-## Time-step sensitivity
+- **Repeatability.** A second runner reproduced all 9,360 exported comparisons, including identifying fields and release labels. Standard (`Replay/Standard.verification.json`) and adverse (`Replay/Adverse.verification.json`) logs use the same governing equations.
+- **Step sensitivity.** All six steps (`Refinement-cases.csv`) from 10 through 0.3125 µs preserve every decision in each of the three film conditions. Peak values do vary. Between 0.625 and 0.3125 µs the largest adverse case change is 62.85 N and 0.295 mm in case 84. Four finer integrations (`Refine84.csv`) down to 0.01953125 µs keep that case accepted. Avoid interpreting decision stability as convergence of all peaks. See differences (`Convergence.csv`).
+- **Moving plates.** A second formulation gives each rotor and stator axial inertia. It shares normal force across three contacts conservatively, takes the smallest simultaneous contact for friction and adds a one-sided retainer. A middle-face interpolation error in preliminary tests was corrected. The force regression (`SplitCheck.csv`) recovers the single-rotor law for each of 8, 7 and 5 series groups at 10,905 points. Obsolete runs are excluded.
+- **Floating sensitivity.** [16 full runs](Floating-summary.csv) all accept 120/120, including both gap biases and contact damping 0.003, 0.006, 0.020 and 0.040 in model units. The two bias cases redistribute gaps without imposing full gravity seating. The worst peak of this set is 837.96 N. The late gates track carriage, spindle and lead rotation. Separate instrumentation (`Plate-motion/README.md`) checks plate speeds in 32 selected histories, including offset retainer contact. These are sampled observations only. [Additional floating checks](FloatMargin20.csv) repeat the narrow-margin condition at finer steps and test selected journal variants.
 
-| Step | SlowFilm accepted | InstantRewet accepted | Early InstantRewet histories | Decisions changed since previous step |
-| ---: | ---: | ---: | ---: | ---: |
-| 10 µs | 120 / 120 | 103 / 120 | 32 / 240 | — |
-| 5 µs | 120 / 120 | 101 / 120 | 37 / 240 | 4 |
-| 2.5 µs | 120 / 120 | 99 / 120 | 42 / 240 | 4 |
-| 1.25 µs | 120 / 120 | 98 / 120 | 44 / 240 | 1 |
-| 0.625 µs | 120 / 120 | 99 / 120 | 42 / 240 | 1 |
+## Where the brake still fails
 
-**Across all five steps, 98 immediate-rewet cases pass consistently, 16 fail consistently and six change their outcome.** The 0.625 and 2.5 µs steps agree on all 120 decisions. The intervening step differs on one case. The CSV includes the 10 and 5 µs immediate-rewet decisions alongside those at 2.5 µs. Between 5 and 2.5 µs, four immediate-rewet decisions changed. Individual peaks changed by up to 81.2 N under SlowFilm and 77.1 N under OilSystem. Even between 1.25 and 0.625 µs, a SlowFilm peak changes by 72.2 N. Peak loads remain unresolved.
-
-## Failure sensitivity
-
-Separate 10 µs calculations vary one assumption at a time under wider oil contamination. The two nut-loss rows include only cases affecting the disabled stage.
-
-| Change | Cases accepted | Implication |
+| [Independent perturbation](Limits20.csv) | Accepted / 120 | Implication |
 | --- | ---: | --- |
-| Moving masses 17.0 / 8.5 kg | 83 / 120 | The selected payload strongly affects arrest |
-| Rail drag reduced by modeled wear | 87 / 120 | Wear allowance needs a measured limit |
-| Journal drag removed | 21 / 120 | The brake depends on journal action |
-| One friction interface unavailable | 114 / 120 | Uneven contact can invalidate arrest |
-| Stage 1 reserve nut unavailable | 0 / 96 | No independent load path demonstrated |
-| Stage 2 reserve nut unavailable | 0 / 96 | No independent load path demonstrated |
+| No journal drag | 21 | Engagement timing and actual wet torque must be measured |
+| No friction at the faces | 0 | Complete loss of traction defeats this mechanism |
+| Only one effective face | 0 | The three interfaces require simultaneous support |
+| Reserve nut lost on either one stage | 24 | The accepted cases do not exercise the failed stage. None of the 96 applicable cases arrest successfully |
+| Both reserve nuts lost | 0 | An independent load path is still required |
+| Spring curve ×0.90 | 114 | Six failures, 931.32 N peak |
+| Immediate refill 0.100 N·s | 118 | Four histories reach the cutoff |
+| Heavy 17.0 / 8.5 kg moving masses | 72 | The loaded design result cannot be used for arbitrary payloads |
 
-A separate power-loss study keeps the primary drive attached with an assumed inertia of 0.010 kg·m² per drive. The selected descending dry case reaches **833 N** at the reference masses and **873 N** at 17.0 / 8.5 kg. With journal action lost, stage 1 travels **4.95–5.01 mm** by 0.55 s against 3.5 mm available and remains in motion.
+The spring sensitivity (`Springs20.csv`) extends a one-point supplier deviation to a whole force curve as a hypothetical screen. It is not a supplier tolerance for assembled packs. At 0.080 N·s the 0.925 and 1.25 multipliers give 118 and 108 accepted pairs. The 0.975 and 1.025 points both pass. Measure actual stacks over their full working range. See the [SPIROL disc spring guide](https://www.spirol.com/assets/files/dsc-disc-spring-design-guide-us.pdf#page=11).
 
-The earlier 65 G15 exceptions map to 18 distinct inputs after removing the old indexing phases. All 65 mapped rows pass the dry and wider-oil checks. Across the larger 72-input historical set at 13.35 / 6.80 kg, one wider-oil case still reaches the cutoff. It has both stages affected, Q = −100 N, V1 = +10.3 mm/s and V2 = 0.
+The 34 input sets in Limits20.csv retain all 748 rejected pairs among 4,080 evaluations. They include deliberately failed mechanisms. Their proportions do not describe field reliability.
 
-## Geometry and strength
+### Combined deviations
 
-FreeCAD reopened the assembly, exercised the feed and returned to HOME. All 1,949 STEP solids matched their IDs and installed bounds on reimport. A second kernel version checked solid validity. The 13 flagged volume comparisons were repeated using adaptive integration. The largest relative volume difference was below 0.000027%.
+The L/H suffix denotes three factors in order. Spring scale is 0.975/1.025, total end gap is 0.045/0.057 mm and nut half-lash is 0.005/0.015 mm. All eight use face sliding/static 0.030/0.035, thread 0.055 and immediate 0.080 N·s rewet. Case 12 fails in four combinations with 0.4 N journal action (`Corners20.csv`) and two with 0.8 N (`Journal20.csv`). See the finer repeat (`Corner-recheck/README.md`).
 
-The local geometry review found no penetration in 921 selected HOME pairs and 184 pack-position checks. All 48 drain ports were open in the nominal model. These checks omit loaded deformation, manufacturing variation and wear.
+[Journal candidates](Window20.csv) retain the same histories, timing and friction-circle reduction. J12 and J16 label 1.2 and 1.6 N equivalent wet capacity. The Dry and OilSeat trials assume four times the corresponding wet capacity. The journal note (`Review/engineering/Journal/README.md`) converts these inputs to torques and spring demands. The reference matrix in the viewer remains the original 0.8 N wet design. Hardware and continuous tolerance limits are unqualified.
 
-The 850 N screen gives **37.11 MPa** average pressure on a 22.905 mm² working land. A 0.60 mm shoe vent leaves 0.160 mm cover. Simple strip estimates give 261–391 MPa bending there. Estimated key bearing stress ranges from about 165 MPa with six-way sharing to 987 MPa on first contact at one key. These calculations do not establish local fatigue strength or material allowables.
+The two assumed capacities each pass all eight combined points and all six reference conditions, giving 3,360 accepted pairs across 28 full matrices. This completes the wider sweep requested in the earlier case 12 note. No hardware or production tolerance is inferred from those points.
 
-## Cassette indications
+### A small force margin
 
-The existing cassette logic gave **four false permissive indications in 16 input patterns**. This separate check is carried forward from G18.
+For the floating model at 1.2 N equivalent, J12HHH combines the upper spring, gap and lash inputs with the adverse wet setting. At 1.25 µs the peak is 847.218 N. [Two extra full runs](Guard20.csv) give 847.922 N at 0.625 µs and 846.886 N at 0.3125 µs. All 120 pairs pass at each step. The lowest remaining headroom for that point is **2.08 N**. It leaves no established allowance for model, measurement, wear or manufacturing uncertainty.
 
-| Fault | Indication | Physical discrepancy |
-| --- | --- | --- |
-| False pattern | Clear | The near and far ends remain at 3.5 and 7 mm |
-| Missing toe | Closed | A load-bearing engagement feature is absent |
-| Empty cradle | Closed | The cassette is missing |
-| Loose sensor | Closed | The near end is displaced by 1 mm |
+## Different fault — power loss with the drive still connected
 
-## Release decisions
+The retained-drive campaign (`Power-loss/Report.md`) completed 306 histories. Across the five retained-drive groups, 152 met the criteria and 154 failed. These counts include repeated controls and refinements. With zero credited main braking torque, the ERC reference descends **4.948 mm on S1 and 5.031 mm on S2** by 0.55 s and remains in motion. A working brake on one drive cannot guarantee arrest of the other. A passive shunt alone does not close the fault set. Three hundred sixty-two numerical refinement comparisons passed, while a stricter adapter check retained 26 vibration discrepancies out of 160 comparisons.
 
-1. **Arrest and retention** — establish an independent load path, verify release and capture under faults, and measure stopping travel with oil, wear and power loss.
-2. **Structure and fit** — qualify the spring seats, thin vent covers, keys, nut capture and mounting reactions. Check the adapters outside the chassis opening.
-3. **Sensing and sampling** — verify cassette presence, engagement, isolation, sealing, sample provenance, retained mass and ±1 g weighing.
-4. **Rover integration** — confirm actual moving masses, payload, motor and gearbox variants, branch current and thermal duty.
+The alternate torque study (`Alternate/MiniReport.md`) covers one failed primary and a surviving brake. At the higher assumed efficiency and inertia, a hypothetical separate 0.90 N·m dynamic brake starts after 50 ms and rises over 5 ms. The surviving main brake delivers 0.90 N·m starting after 15 ms and rising over 2 ms. Four selected fine cases pass. The auxiliary device is absent from CAD. It does not solve a broken shaft, a missing reserve nut or common oil contamination. The study records all three unresolved refinement differences among 408 checks.
 
-**Release remains on hold.** The calculations support design review only.
+The [Kendrion 86 61104H00-0022](https://www.kendrion.com/en/productfinder/group/product/brakes/86-61104h00-0022) has a catalogue **static** rating of 2.2 N·m and IP00 construction. The [H00 instructions, pp. 9–12](https://www.kendrion.com/fileadmin/user_upload/Downloads/Datasheets_Operating_instructions/Industrial_Brakes/Operating-Instructions-permanent-magnet-brake-pm-line-BA-86-611..H00-2022.07.pdf#page=9) require dry friction surfaces. No wet torque or independent safety function is assigned to this unit. A proposed enclosure lacks space at the nearest posts. A rack concept also interferes with the stage 2 support. Neither is installed.
+
+**Release conditions.** Resolve the independent arrest path and single failures, obtain measurements and repeat the model with traceable data. Confirm frame retention, power limits, moving cable clearance, cassette latch detection, guarding and soil tests separately. The [evidence checklist](../engineering/Bench-evidence.csv) keeps these items open.
