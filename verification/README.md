@@ -67,6 +67,17 @@ The available travel is 3.5 mm up on either stage and 3.5 / 7.5 mm down on stage
 
 Late observation starts at 0.18 s for the steady history and 0.46 s for the reversal. **All 21 rejected reference cases still report Quiet = 1** because early exit can bypass the observation period. Always read the acceptance flag and both end times. Energy error is a separate numerical diagnostic.
 
+## Reproduce the reference
+
+The [offline review kit](Offline-review.zip) includes a browser viewer and the numerical model. Extract the ZIP and open **LOCO-G19.html** to inspect the assembly and compare individual cases. To rerun the reference on Linux, use Python 3.10 or newer and a C11 compiler in the extracted directory.
+
+```sh
+cd replay
+python3 replay.py --workers 2
+```
+
+A clean local run reproduced **1,200 histories** with **zero mismatches across 7,320 checked cells**. Those cells include 6,600 model outputs and 720 input or status fields. The comparison excludes the two archival decisions at 10 and 5 µs. See **results/verification.json** for differences from the reference. Matching results confirm that the calculations can be reproduced on that system. Physical performance remains untested.
+
 ## Time-step sensitivity
 
 | Step | SlowFilm accepted | InstantRewet accepted | Early InstantRewet histories | Decisions changed since previous step |

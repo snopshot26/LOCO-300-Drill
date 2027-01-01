@@ -1,6 +1,6 @@
 ![LOCO 300 on the rover. G19 two-stage science drill, 735 mm of feed travel, 300 mm target depth and 24 V supply.](Assembly.png)
 
-[**FreeCAD assembly**](LOCO-300.FCStd) · [**STEP + STL**](Drill-STEP.zip) · [**Parts list**](Parts.csv) · [**Engineering guide**](engineering/README.md) · [**Verification**](verification/README.md)
+[**Offline 3D viewer**](verification/Offline-review.zip) · [**FreeCAD assembly**](LOCO-300.FCStd) · [**STEP + STL**](Drill-STEP.zip) · [**Parts list**](Parts.csv) · [**Engineering guide**](engineering/README.md) · [**Verification**](verification/README.md)
 
 LOCO 300 carries a soil auger above the rover’s belly during transport. Two slides lower it through the chassis opening. The tube guides soil up the auger to a hopper, where a rake directs the sample into one of two removable receivers. Each receiver has a weighing station at the retracted position.
 
@@ -24,8 +24,11 @@ The tip starts **27.50 mm above the belly**. With the belly 358.51 mm above leve
 
 ## Open the assembly
 
+**No CAD software required for a first look.** Extract the [offline review kit](verification/Offline-review.zip) and open **LOCO-G19.html**. Drag to rotate, scroll to zoom and click a part to isolate it. The browser uses local data only. The 3D preview requires WebGL 2.
+
 | File | What to look for |
 | --- | --- |
+| [Offline review kit](verification/Offline-review.zip) | Rotate the model, search by ID and select any of 120 cases. Includes optional source code to replay the calculations. |
 | [FreeCAD model](LOCO-300.FCStd) | Full rover reference and **1,952 drill components**. Change **Feed** in the G19 preview to inspect the motion. |
 | [STEP and auger STL](Drill-STEP.zip) | **1,949 solids** and the original auger mesh. Import both files at the same origin in millimetres. |
 | [Parts register](Parts.csv) | **1,643 entries** covering every drill ID, with quantities, materials and supply routes. |
