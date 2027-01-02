@@ -2,61 +2,9 @@ ID,Part,Source,Quantity,Unit,Material,Estimated mass (g),CAD IDs,Release
 U01,Drill Auger,REUSE,1,article,TBD,,U01,HOLD
 U02,Drill Tube,REUSE,1,article,TBD,,U02,HOLD
 U31,Maxon drive - exact variant unknown,REUSE,1,drive,TBD,492.0,U28 U29 U31 U32,HOLD
-MJL1,Socket Head Screw M4 x 12,BUY,1,piece,"Steel, grade open",2.07342,MJL1,HOLD
-MJL2,Socket Head Screw M4 x 12,BUY,1,piece,"Steel, grade open",2.07342,MJL2,HOLD
-MJL3,Socket Head Screw M4 x 12,BUY,1,piece,"Steel, grade open",2.07342,MJL3,HOLD
-MJR1,Socket Head Screw M4 x 12,BUY,1,piece,"Steel, grade open",2.07342,MJR1,HOLD
-MJR2,Socket Head Screw M4 x 12,BUY,1,piece,"Steel, grade open",2.07342,MJR2,HOLD
-MJR3,Socket Head Screw M4 x 12,BUY,1,piece,"Steel, grade open",2.07342,MJR3,HOLD
-MKL1,Socket Head Screw M4 x 12,BUY,1,piece,"Steel, grade open",2.10493,MKL1,HOLD
-MKL2,Socket Head Screw M4 x 12,BUY,1,piece,"Steel, grade open",2.10493,MKL2,HOLD
-MKL3,Socket Head Screw M4 x 12,BUY,1,piece,"Steel, grade open",2.10493,MKL3,HOLD
-MKR1,Socket Head Screw M4 x 12,BUY,1,piece,"Steel, grade open",2.10493,MKR1,HOLD
-MKR2,Socket Head Screw M4 x 12,BUY,1,piece,"Steel, grade open",2.10493,MKR2,HOLD
-MKR3,Socket Head Screw M4 x 12,BUY,1,piece,"Steel, grade open",2.10493,MKR3,HOLD
-MPL1,Socket Head Screw M3 x 8,BUY,1,piece,"Steel, grade open",0.85108,MPL1,HOLD
-MPL1W,Flat Washer M3,BUY,1,piece,"Steel, grade open",0.11542,MPL1W,HOLD
-MPL2,Socket Head Screw M3 x 8,BUY,1,piece,"Steel, grade open",0.85108,MPL2,HOLD
-MPL2W,Flat Washer M3,BUY,1,piece,"Steel, grade open",0.11542,MPL2W,HOLD
-MPR1,Socket Head Screw M3 x 8,BUY,1,piece,"Steel, grade open",0.85108,MPR1,HOLD
-MPR1W,Flat Washer M3,BUY,1,piece,"Steel, grade open",0.11542,MPR1W,HOLD
-MPR2,Socket Head Screw M3 x 8,BUY,1,piece,"Steel, grade open",0.85108,MPR2,HOLD
-MPR2W,Flat Washer M3,BUY,1,piece,"Steel, grade open",0.11542,MPR2W,HOLD
-MWL1,Socket Head Screw M3 x 12,BUY,1,piece,"Steel, grade open",1.08999,MWL1,HOLD
-MWL2,Socket Head Screw M3 x 12,BUY,1,piece,"Steel, grade open",1.08999,MWL2,HOLD
-MWL3,Socket Head Screw M3 x 12,BUY,1,piece,"Steel, grade open",1.08999,MWL3,HOLD
-MWL4,Socket Head Screw M3 x 12,BUY,1,piece,"Steel, grade open",1.08999,MWL4,HOLD
-MWR1,Socket Head Screw M3 x 12,BUY,1,piece,"Steel, grade open",1.08999,MWR1,HOLD
-MWR2,Socket Head Screw M3 x 12,BUY,1,piece,"Steel, grade open",1.08999,MWR2,HOLD
-MWR3,Socket Head Screw M3 x 12,BUY,1,piece,"Steel, grade open",1.08999,MWR3,HOLD
-MWR4,Socket Head Screw M3 x 12,BUY,1,piece,"Steel, grade open",1.08999,MWR4,HOLD
-MZL1,Socket Head Screw M4 x 10,BUY,1,piece,"Steel, grade open",1.84463,MZL1,HOLD
-MZL1W,Flat Washer M4,BUY,1,piece,"Steel, grade open",0.38003,MZL1W,HOLD
-MZL2,Socket Head Screw M4 x 10,BUY,1,piece,"Steel, grade open",1.84463,MZL2,HOLD
-MZL2W,Flat Washer M4,BUY,1,piece,"Steel, grade open",0.38003,MZL2W,HOLD
-MZL3,Socket Head Screw M4 x 10,BUY,1,piece,"Steel, grade open",1.84463,MZL3,HOLD
-MZL3W,Flat Washer M4,BUY,1,piece,"Steel, grade open",0.38003,MZL3W,HOLD
-MZR1,Socket Head Screw M4 x 10,BUY,1,piece,"Steel, grade open",1.84463,MZR1,HOLD
-MZR1W,Flat Washer M4,BUY,1,piece,"Steel, grade open",0.38003,MZR1W,HOLD
-MZR2,Socket Head Screw M4 x 10,BUY,1,piece,"Steel, grade open",1.84463,MZR2,HOLD
-MZR2W,Flat Washer M4,BUY,1,piece,"Steel, grade open",0.38003,MZR2W,HOLD
-MZR3,Socket Head Screw M4 x 10,BUY,1,piece,"Steel, grade open",1.84463,MZR3,HOLD
-MZR3W,Flat Washer M4,BUY,1,piece,"Steel, grade open",0.38003,MZR3W,HOLD
-MBL,Rear Plate Adapter L,MAKE,1,piece,Aluminium 6082 study,139.41726,MBL,HOLD
-MBR,Rear Plate Adapter R,MAKE,1,piece,Aluminium 6082 study,146.54526,MBR,HOLD
-MFL,Middle Plate Adapter L,MAKE,1,piece,Aluminium 6082 study,82.84863,MFL,HOLD
-MFR,Middle Plate Adapter R,MAKE,1,piece,Aluminium 6082 study,82.84863,MFR,HOLD
-MRL,Mount Rail L,MAKE,1,piece,Aluminium 6082 study,147.592,MRL,HOLD
-MRR,Mount Rail R,MAKE,1,piece,Aluminium 6082 study,147.592,MRR,HOLD
-MSBL,Rear Fit Shim L,MAKE,1,piece,Aluminium fit stock,2.67918,MSBL,HOLD
-MSBR,Rear Fit Shim R,MAKE,1,piece,Aluminium fit stock,2.67918,MSBR,HOLD
-MSFL,Middle Fit Shim L,MAKE,1,piece,Aluminium fit stock,3.82422,MSFL,HOLD
-MSFR,Middle Fit Shim R,MAKE,1,piece,Aluminium fit stock,3.82422,MSFR,HOLD
 SP05,Rake Gearmotor 2361 HP Relief Proxy,BUY,1,gearmotor,TBD,9.587,SP70 SP71 SP05 SP06 WMT1 WMT2,HOLD
 CA19,Lift Base With Readout Seats A,MAKE,1,piece,Al,44.02671,CA19,HOLD
 CA43,Wide Toe Shuttle A,MAKE,1,piece,Ti64,9.45916,CA43,HOLD
-CB19,Lift Base With Readout Seats B,MAKE,1,piece,Al,44.02671,CB19,HOLD
-CB43,Wide Toe Shuttle B,MAKE,1,piece,Ti64,9.45916,CB43,HOLD
 FRL1,Left Outer Web [FRL1],MAKE,1,member,Al,697.34483,FRL1,HOLD
 FRR1,Right Outer Web [FRR1],MAKE,1,member,Al,1027.27146,FRR1,HOLD
 CA44,Near Readout Board A,RESERVE,1,piece,Board allowance,0.16583,CA44,HOLD
@@ -75,30 +23,10 @@ CA56,Low Cap Register Screw 3 A,RESERVE,1,piece,Steel,0.08425,CA56,HOLD
 CA57,Low Cap Register Screw 4 A,RESERVE,1,piece,Steel,0.08425,CA57,HOLD
 CA58,Near Local Flex Tail A,RESERVE,1,piece,Flex allowance,0.04305,CA58,HOLD
 CA59,Far Local Flex Tail A,RESERVE,1,piece,Flex allowance,0.0216,CA59,HOLD
-CB44,Near Readout Board B,RESERVE,1,piece,Board allowance,0.16583,CB44,HOLD
-CB45,Far Readout Board B,RESERVE,1,piece,Board allowance,0.13207,CB45,HOLD
-CB46,Rail Readout Envelope 1 B,RESERVE,1,piece,IC allowance,0.00266,CB46,HOLD
-CB47,Rail Readout Envelope 2 B,RESERVE,1,piece,IC allowance,0.00266,CB47,HOLD
-CB48,Rail Readout Envelope 3 B,RESERVE,1,piece,IC allowance,0.00266,CB48,HOLD
-CB49,Rail Readout Envelope 4 B,RESERVE,1,piece,IC allowance,0.00266,CB49,HOLD
-CB50,Rail Readout Envelope 5 B,RESERVE,1,piece,IC allowance,0.00266,CB50,HOLD
-CB51,Rail Readout Envelope 6 B,RESERVE,1,piece,IC allowance,0.00266,CB51,HOLD
-CB52,Rail Readout Envelope 7 B,RESERVE,1,piece,IC allowance,0.00266,CB52,HOLD
-CB53,Rail Readout Envelope 8 B,RESERVE,1,piece,IC allowance,0.00266,CB53,HOLD
-CB54,Low Cap Register Screw 1 B,RESERVE,1,piece,Steel,0.08425,CB54,HOLD
-CB55,Low Cap Register Screw 2 B,RESERVE,1,piece,Steel,0.08425,CB55,HOLD
-CB56,Low Cap Register Screw 3 B,RESERVE,1,piece,Steel,0.08425,CB56,HOLD
-CB57,Low Cap Register Screw 4 B,RESERVE,1,piece,Steel,0.08425,CB57,HOLD
-CB58,Near Local Flex Tail B,RESERVE,1,piece,Flex allowance,0.04305,CB58,HOLD
-CB59,Far Local Flex Tail B,RESERVE,1,piece,Flex allowance,0.0216,CB59,HOLD
 CA01,Grooved Receiver A,SPECIAL,1,member,PC,54.99467,CA01,HOLD
 CA12,Slotted Twin Land Slider A,SPECIAL,1,member,Steel,4.63025,CA12,HOLD
 CA13,Keeper Saddle With Raised Rails A,SPECIAL,1,member,Al,7.9291,CA13,HOLD
 CA14,Hook Saddle With Raised Rails A,SPECIAL,1,member,Al,6.8849,CA14,HOLD
-CB01,Grooved Receiver B,SPECIAL,1,member,PC,54.99467,CB01,HOLD
-CB12,Slotted Twin Land Slider B,SPECIAL,1,member,Steel,3.77883,CB12,HOLD
-CB13,Hook Saddle With Raised Rails B,SPECIAL,1,member,Al,6.8849,CB13,HOLD
-CB14,Keeper Saddle With Raised Rails B,SPECIAL,1,member,Al,7.9291,CB14,HOLD
 H1LowerJournal,Reserve 1 | Lower journal with twelve ports [H1LowerJournal],MAKE,1,piece,"Steel. Grade, finishing and oil performance pending.",7.226674186558,H1LowerJournal,HOLD
 H1LRotor,Reserve 1 | Lower two-wave splined rotor [H1LRotor],MAKE,1,piece,"Steel. Grade, finishing and oil performance pending.",0.388671452160,H1LRotor,HOLD
 H2LowerJournal,Reserve 2 | Lower journal with twelve ports [H2LowerJournal],MAKE,1,piece,"Steel. Grade, finishing and oil performance pending.",4.989240885310,H2LowerJournal,HOLD
@@ -110,19 +38,9 @@ CA11,Cartridge A | Cover Screw 4,BUY,1,screw,Steel,0.88664,CA11,HOLD
 CA20,Cartridge A | TAL221 Load Cell Envelope,BUY,1,cell,TBD,12.39662,CA20 TAP TAW1 TAW2 TAW3 TAW4,HOLD
 CA30,Cartridge A | Fixed Bolt 1,BUY,1,screw,Steel,0.65544,CA30,HOLD
 CA31,Cartridge A | Fixed Bolt 2,BUY,1,screw,Steel,0.65544,CA31,HOLD
-CB08,Cartridge B | Cover Screw 1,BUY,1,screw,Steel,0.88664,CB08,HOLD
-CB09,Cartridge B | Cover Screw 2,BUY,1,screw,Steel,0.88664,CB09,HOLD
-CB10,Cartridge B | Cover Screw 3,BUY,1,screw,Steel,0.88664,CB10,HOLD
-CB11,Cartridge B | Cover Screw 4,BUY,1,screw,Steel,0.88664,CB11,HOLD
-CB20,Cartridge B | TAL221 Load Cell Envelope,BUY,1,cell,TBD,12.39662,CB20 TBP TBW1 TBW2 TBW3 TBW4,HOLD
-CB30,Cartridge B | Fixed Bolt 1,BUY,1,screw,Steel,0.65544,CB30,HOLD
-CB31,Cartridge B | Fixed Bolt 2,BUY,1,screw,Steel,0.65544,CB31,HOLD
 DA2,Pololu 3042 Lid Body Envelope A [DA2],BUY,1,piece,Motor,9.5,DA2 LA15 LA24 LA25,HOLD
 DA3,Pololu 3040 Pin Body Envelope A [DA3],BUY,1,piece,Motor,9.5,DA3 LA13 LA20 LA21,HOLD
-DB2,Pololu 3042 Lid Body Envelope B [DB2],BUY,1,piece,Motor,9.5,DB2 LB15 LB24 LB25,HOLD
-DB3,Pololu 3040 Pin Body Envelope B [DB3],BUY,1,piece,Motor,9.5,DB3 LB13 LB20 LB21,HOLD
 EA06,Lift A | Pololu 4798 Envelope,BUY,1,gearmotor,TBD,9.5,EA05 EA06,HOLD
-EB06,Lift B | Pololu 4798 Envelope,BUY,1,gearmotor,TBD,9.5,EB05 EB06,HOLD
 F1020,Feed 1 | Radial Bearing 1,BUY,1,bearing,TBD,21.7,F1020,HOLD
 F1021,Feed 1 | Radial Bearing 2,BUY,1,bearing,TBD,21.7,F1021,HOLD
 F1040,Feed 1 | Thrust Bearing 1,BUY,1,bearing,TBD,21.0,F1040,HOLD
@@ -395,24 +313,6 @@ LA93,Vishay VCNT2030 Stop Witness 1 A [LA93],BUY,1,piece,Sensor,0.00571,LA93,HOL
 LA94,Vishay VCNT2030 Stop Witness 2 A [LA94],BUY,1,piece,Sensor,0.00571,LA94,HOLD
 LA97,Vishay VCNT2030 Socket Witness 1 A [LA97],BUY,1,piece,Sensor,0.00571,LA97,HOLD
 LA98,Vishay VCNT2030 Socket Witness 2 A [LA98],BUY,1,piece,Sensor,0.00571,LA98,HOLD
-LB101,Vishay VCNT2030 Bar Witness B [LB101],BUY,1,piece,Sensor,0.00571,LB101,HOLD
-LB103,Vishay VCNT2030 Socket Index B [LB103],BUY,1,piece,Sensor,0.00571,LB103,HOLD
-LB11,Pololu 3040 Dog Body Envelope B [LB11],BUY,1,piece,Motor,9.5,LB11 LB14 LB22 LB23,HOLD
-LB12,Pololu 3040 Boot Body Envelope B [LB12],BUY,1,piece,Motor,9.5,LB12 LB16 LB26 LB27,HOLD
-LB121,Pololu 2834 Module Envelope B [LB121],BUY,1,piece,Module,1.0,LB121,HOLD
-LB122,TI DRV8848 Cell 1 B [LB122],BUY,1,piece,Cell,0.25383,LB122,HOLD
-LB123,TI DRV8848 Cell 2 B [LB123],BUY,1,piece,Cell,0.25383,LB123,HOLD
-LB127,Hirose FH26W Lower Reserve B [LB127],BUY,1,piece,SocketHousing,0.04752,LB127,HOLD
-LB128,Hirose FH26W Upper Reserve B [LB128],BUY,1,piece,SocketHousing,0.04752,LB128,HOLD
-LB82,Wurth 15406094BA500 IR Source 1 B [LB82],BUY,1,piece,Sensor,0.00344,LB82,HOLD
-LB83,Wurth 15406094BA500 IR Source 2 B [LB83],BUY,1,piece,Sensor,0.00344,LB83,HOLD
-LB84,Wurth 1540601NEA200 Photo Receiver 1 B [LB84],BUY,1,piece,Sensor,0.00634,LB84,HOLD
-LB85,Wurth 1540601NEA200 Photo Receiver 2 B [LB85],BUY,1,piece,Sensor,0.00634,LB85,HOLD
-LB92,TI FDC1004 DSC Reserve B [LB92],BUY,1,piece,Sensor,0.03835,LB92,HOLD
-LB93,Vishay VCNT2030 Stop Witness 1 B [LB93],BUY,1,piece,Sensor,0.00571,LB93,HOLD
-LB94,Vishay VCNT2030 Stop Witness 2 B [LB94],BUY,1,piece,Sensor,0.00571,LB94,HOLD
-LB97,Vishay VCNT2030 Socket Witness 1 B [LB97],BUY,1,piece,Sensor,0.00571,LB97,HOLD
-LB98,Vishay VCNT2030 Socket Witness 2 B [LB98],BUY,1,piece,Sensor,0.00571,LB98,HOLD
 LK01,Joint LK01 | SFR1 to K103,BUY,1,screw,Steel,0.81371,LK01,HOLD
 LK02,Joint LK02 | SFR1 to K103,BUY,1,screw,Steel,0.81371,LK02,HOLD
 LS10,Joint LS10 | SL7 to SFL1,BUY,1,screw,Steel,0.8088,LS10,HOLD
@@ -437,8 +337,6 @@ LS51,Joint LS51 | SL7 to SFL1,BUY,1,screw,Steel,1.13054,LS51,HOLD
 LS52,Joint LS52 | SL7 to SFL1,BUY,1,screw,Steel,1.13054,LS52,HOLD
 MA06,Keeper A | VCNT2030 Seated Sensor [MA06],BUY,1,piece,IC envelope,0.00266,MA06,HOLD
 MA07,Keeper A | VCNT2030 Released Sensor [MA07],BUY,1,piece,IC envelope,0.00266,MA07,HOLD
-MB06,Keeper B | VCNT2030 Seated Sensor [MB06],BUY,1,piece,IC envelope,0.00266,MB06,HOLD
-MB07,Keeper B | VCNT2030 Released Sensor [MB07],BUY,1,piece,IC envelope,0.00266,MB07,HOLD
 P07,Pilot Bearing 61809 1,BUY,1,bearing,Steel,38.0,P07,HOLD
 P08,Pilot Bearing 61809 2,BUY,1,bearing,Steel,38.0,P08,HOLD
 P18,Pinion Support Bearing 1,BUY,1,bearing,Steel,4.02,P18,HOLD
@@ -515,20 +413,6 @@ TAXO,4.9152 MHz clock allocation [TAXO],BUY,1,piece,XO,0.01983,TAXO,HOLD
 TB11,Feed 2 | Armature Screw 1,BUY,1,screw,Steel,0.54793,TB11,HOLD
 TB12,Feed 2 | Armature Screw 2,BUY,1,screw,Steel,0.54793,TB12,HOLD
 TB13,Feed 2 | Armature Screw 3,BUY,1,screw,Steel,0.54793,TB13,HOLD
-TBAC,Air bypass 0201 [TBAC],BUY,1,piece,CC,0.00065,TBAC,HOLD
-TBADC,ADS1232 PW package maximum [TBADC],BUY,1,piece,AD,0.10637,TBADC,HOLD
-TBAU,Air reference TMP119 [TBAU],BUY,1,piece,U,0.00184,TBAU,HOLD
-TBBC,ADC reference bypass [TBBC],BUY,1,piece,CC,0.00065,TBBC,HOLD
-TBBU,ADC reference TMP119 [TBBU],BUY,1,piece,U,0.00184,TBBU,HOLD
-TBFB,PGA capacitor 100 nF C0G 1206 reserve [TBFB],BUY,1,piece,CG,0.05842,TBFB,HOLD
-TBH,FH34SRJ-6S-0.5SH closed allocation [TBH],BUY,1,piece,JH,0.0532,TBH,HOLD
-TBMC,STM32G031G8U6 maximum [TBMC],BUY,1,piece,MC,0.02421,TBMC,HOLD
-TBRC,"0.1 uF 0201 bypass, mounted keep-out [TBRC]",BUY,1,piece,CC,0.00065,TBRC,HOLD
-TBRU,"TMP119AIYBGR, package maximum [TBRU]",BUY,1,piece,U,0.00184,TBRU,HOLD
-TBTC,"0.1 uF 0201 bypass, mounted keep-out [TBTC]",BUY,1,piece,CC,0.00065,TBTC,HOLD
-TBTU,"TMP119AIYBGR, package maximum [TBTU]",BUY,1,piece,U,0.00184,TBTU,HOLD
-TBVR,3.3 V regulator allocation [TBVR],BUY,1,piece,VR,0.02808,TBVR,HOLD
-TBXO,4.9152 MHz clock allocation [TBXO],BUY,1,piece,XO,0.01983,TBXO,HOLD
 U18,Lower Angular Contact Bearing DB 7001A5,BUY,1,matched pair,Steel,42.0,U18 U19,HOLD
 U22,Axial Clamp Socket Screw M4 x 14,BUY,1,piece,Steel,2.15834,U22,HOLD
 U301,Gearhead Socket Screw M3 x 8 1,BUY,1,screw,Steel,0.89307,U301,HOLD
@@ -567,14 +451,6 @@ TAL1,Free-end probe wire [TAL1],FINISH,1,cut,CU,0.00041,TAL1,HOLD
 TAL2,Free-end probe wire [TAL2],FINISH,1,cut,CU,0.00041,TAL2,HOLD
 TAL3,Free-end probe wire [TAL3],FINISH,1,cut,CU,0.00041,TAL3,HOLD
 TAL4,Free-end probe wire [TAL4],FINISH,1,cut,CU,0.00041,TAL4,HOLD
-TBD1,Probe trunk [TBD1] [TBD1],FINISH,1,cut,CU,0.00088,TBD1,HOLD
-TBD2,Probe trunk [TBD2] [TBD2],FINISH,1,cut,CU,0.00088,TBD2,HOLD
-TBD3,Probe trunk [TBD3] [TBD3],FINISH,1,cut,CU,0.00088,TBD3,HOLD
-TBD4,Probe trunk [TBD4] [TBD4],FINISH,1,cut,CU,0.00089,TBD4,HOLD
-TBL1,Free-end probe wire [TBL1],FINISH,1,cut,CU,0.00041,TBL1,HOLD
-TBL2,Free-end probe wire [TBL2],FINISH,1,cut,CU,0.00041,TBL2,HOLD
-TBL3,Free-end probe wire [TBL3],FINISH,1,cut,CU,0.00041,TBL3,HOLD
-TBL4,Free-end probe wire [TBL4],FINISH,1,cut,CU,0.00041,TBL4,HOLD
 W10A,Harness 1 | Motion Stationary Leg,FINISH,1,continuous cut,TBD,9.98308,W10A W10B W10C W10F W10M,HOLD
 W11A,Harness 1 | Logic Stationary Leg,FINISH,1,continuous cut,TBD,9.98308,W11A W11B W11C W11F W11M,HOLD
 W12A,Harness 1 | Safety Stationary Leg,FINISH,1,continuous cut,TBD,9.59911,W12A W12B W12C W12F W12M,HOLD
@@ -604,10 +480,6 @@ TAFA,"AVDD, DVDD, logic and clock bypass allowance [TAFA]",KIT,1,zone,PS,0.00902
 TAFC,Regulator and logic bypass bank [TAFC],KIT,1,zone,PS,0.01981,TAFC,HOLD
 TAFD,"UART series, I2C pull-ups and test pads [TAFD]",KIT,1,zone,PS,0.01681,TAFD,HOLD
 TAFE,"Supply monitor, straps and debug lands [TAFE]",KIT,1,zone,PS,0.00402,TAFE,HOLD
-TBFA,"AVDD, DVDD, logic and clock bypass allowance [TBFA]",KIT,1,zone,PS,0.00902,TBFA,HOLD
-TBFC,Regulator and logic bypass bank [TBFC],KIT,1,zone,PS,0.01981,TBFC,HOLD
-TBFD,"UART series, I2C pull-ups and test pads [TBFD]",KIT,1,zone,PS,0.01681,TBFD,HOLD
-TBFE,"Supply monitor, straps and debug lands [TBFE]",KIT,1,zone,PS,0.00402,TBFE,HOLD
 W1D0,Harness 1 | Fixed Mated Signal Reserve,KIT,1,mated pair,TBD,0.6,W1D0,HOLD
 W1D1,Harness 1 | Moving Mated Signal Reserve,KIT,1,mated pair,TBD,0.6,W1D1,HOLD
 W1V0,Harness 1 | Fixed Mated Power Reserve,KIT,1,mated pair,TBD,1.5,W1V0,HOLD
@@ -630,21 +502,8 @@ CA33,Scale A | Matched dual-stop scale bed [CA33],MAKE,1,piece,Al,5.91986,CA33,H
 CA34,Scale A | Reinforced integral gear and drag cam shaft [CA34],MAKE,1,piece,Steel,6.04334,CA34,HOLD
 CA35,Keeper Carrier with Slotted Track A [CA35],MAKE,1,piece,Al,7.71776,CA35,HOLD
 CA61,Shoe Keeper A [CA61],MAKE,1,piece,Al,1.60522,CA61,HOLD
-CB02,Recessed Inlet Seat B [CB02],MAKE,1,member,Al,17.59749,CB02,HOLD
-CB04,Cartridge B | Offset Gate Ring,MAKE,1,member,POM,5.52991,CB04,HOLD
-CB05,Pocket Rim Shutter B [CB05],MAKE,1,piece,POM,6.72922,CB05,HOLD
-CB06,Track Cover B [CB06],MAKE,1,piece,Al,23.53693,CB06,HOLD
-CB15,Scale B | Motor seat with keyed spring bore [CB15],MAKE,1,piece,Al,3.78248,CB15,HOLD
-CB21,Cartridge B | Fixed End Plinth,MAKE,1,member,Al,0.54184,CB21,HOLD
-CB23,Scale B | Long Arm Outboard Instrument Fork [CB23],MAKE,1,member,Al,14.92863,CB23,HOLD
-CB33,Scale B | Matched dual-stop scale bed [CB33],MAKE,1,piece,Al,5.91986,CB33,HOLD
-CB34,Scale B | Reinforced integral gear and drag cam shaft [CB34],MAKE,1,piece,Steel,6.04334,CB34,HOLD
-CB35,Keeper Carrier with Slotted Track B [CB35],MAKE,1,piece,Al,7.70239,CB35,HOLD
-CB61,Shoe Keeper B [CB61],MAKE,1,piece,Al,1.60522,CB61,HOLD
 DA1,Indexed Socket A [DA1],MAKE,1,piece,Steel,2.45112,DA1,HOLD
 DA4,Suspension Plate A [DA4],MAKE,1,piece,Al,4.49637,DA4,HOLD
-DB1,Indexed Socket B [DB1],MAKE,1,piece,Steel,2.45112,DB1,HOLD
-DB4,Suspension Plate B [DB4],MAKE,1,piece,Al,4.49637,DB4,HOLD
 EA04,Scale A | Axially captured drive hub gear [EA04],MAKE,1,piece,Steel,0.57767,EA04,HOLD
 EA07,Scale A | Reduced float idler pin 1 [EA07],MAKE,1,piece,Steel,0.04019,EA07,HOLD
 EA08,Scale A | Reduced float idler pin 2 [EA08],MAKE,1,piece,Steel,0.04019,EA08,HOLD
@@ -661,22 +520,6 @@ EA44,Scale A | Split upper gear end shell [EA44],MAKE,1,piece,Bronze,0.0386,EA44
 EA45,Scale A | Lower thrust key [EA45],MAKE,1,piece,J coupon,0.01639,EA45,HOLD
 EA47,Scale A | Keyed preload washer [EA47],MAKE,1,piece,Steel,0.02293,EA47,HOLD
 EA48,Scale A | Drive hub friction washer [EA48],MAKE,1,piece,J coupon,0.0058,EA48,HOLD
-EB04,Scale B | Axially captured drive hub gear [EB04],MAKE,1,piece,Steel,0.57767,EB04,HOLD
-EB07,Scale B | Reduced float idler pin 1 [EB07],MAKE,1,piece,Steel,0.04019,EB07,HOLD
-EB08,Scale B | Reduced float idler pin 2 [EB08],MAKE,1,piece,Steel,0.04019,EB08,HOLD
-EB13,Scale B | Split lower gear end shell [EB13],MAKE,1,piece,Bronze,0.0386,EB13,HOLD
-EB14,Scale B | Split lower journal shell [EB14],MAKE,1,piece,Bronze,0.03328,EB14,HOLD
-EB16,Scale B | Journal cap with retaining lip [EB16],MAKE,1,piece,Al,0.12259,EB16,HOLD
-EB33,Scale B | Upper thrust key [EB33],MAKE,1,piece,J coupon,0.02339,EB33,HOLD
-EB34,Scale B | Split upper journal shell [EB34],MAKE,1,piece,Bronze,0.03328,EB34,HOLD
-EB35,Scale B | Inner stationary friction pad [EB35],MAKE,1,piece,J coupon,0.03245,EB35,HOLD
-EB36,Scale B | Outer stationary friction pad [EB36],MAKE,1,piece,J coupon,0.03245,EB36,HOLD
-EB37,Scale B | Guided brake pressure plate [EB37],MAKE,1,piece,Steel,0.39486,EB37,HOLD
-EB39,Scale B | Brake reaction cover [EB39],MAKE,1,piece,Al,0.82581,EB39,HOLD
-EB44,Scale B | Split upper gear end shell [EB44],MAKE,1,piece,Bronze,0.0386,EB44,HOLD
-EB45,Scale B | Lower thrust key [EB45],MAKE,1,piece,J coupon,0.01639,EB45,HOLD
-EB47,Scale B | Keyed preload washer [EB47],MAKE,1,piece,Steel,0.02293,EB47,HOLD
-EB48,Scale B | Drive hub friction washer [EB48],MAKE,1,piece,J coupon,0.0058,EB48,HOLD
 FT11,Front Tie 1,MAKE,1,member,Al,40.48704,FT11,HOLD
 FT12,Front Tie 2 With Traverse Relief,MAKE,1,member,Al,99.2484,FT12,HOLD
 FT21,Rear Tie 1,MAKE,1,member,Al,40.48704,FT21,HOLD
@@ -747,48 +590,8 @@ LA68,Lower Tongue Shoe A [LA68],MAKE,1,piece,Al,4.01092,LA68,HOLD
 LA69,Upper Tongue Shoe A [LA69],MAKE,1,piece,Al,1.29664,LA69,HOLD
 LA86,Beam Mask 1 A [LA86],MAKE,1,piece,Al,0.00718,LA86,HOLD
 LA87,Beam Mask 2 A [LA87],MAKE,1,piece,Al,0.00616,LA87,HOLD
-LB05,Return Spring Cap B [LB05],MAKE,1,piece,Al,0.61555,LB05,HOLD
-LB06,Pick Up Head B [LB06],MAKE,1,piece,Al,0.20134,LB06,HOLD
-LB130,Carrier Lower Foot 1 B [LB130],MAKE,1,piece,Al,0.0404,LB130,HOLD
-LB131,Carrier Upper Foot 1 B [LB131],MAKE,1,piece,Al,0.07077,LB131,HOLD
-LB132,Carrier Lower Foot 2 B [LB132],MAKE,1,piece,Al,0.0404,LB132,HOLD
-LB133,Carrier Upper Foot 2 B [LB133],MAKE,1,piece,Al,0.07077,LB133,HOLD
-LB135,Horizontal Tail Bridge B [LB135],MAKE,1,piece,Al,0.67165,LB135,HOLD
-LB140,Floating Shoe B [LB140],MAKE,1,piece,Steel,0.48822,LB140,HOLD
-LB30,Dog Positive Cam B [LB30],MAKE,1,piece,Al,1.36817,LB30,HOLD
-LB31,Compensated Pin Cam B [LB31],MAKE,1,piece,Al,1.02393,LB31,HOLD
-LB32,Force Boot Cam B [LB32],MAKE,1,piece,Al,1.28066,LB32,HOLD
-LB33,Socket Fork B [LB33],MAKE,1,piece,Steel,0.73715,LB33,HOLD
-LB34,Clearance Pickup Fork B [LB34],MAKE,1,piece,Steel,0.89472,LB34,HOLD
-LB35,Relieved Socket Bar B [LB35],MAKE,1,piece,Steel,0.31904,LB35,HOLD
-LB36,Outer Spigot B [LB36],MAKE,1,piece,Al,0.28379,LB36,HOLD
-LB37,Reaction Bridge B [LB37],MAKE,1,piece,Steel,1.99254,LB37,HOLD
-LB40,Shoulder Guide 1 B [LB40],MAKE,1,piece,Steel,0.17698,LB40,HOLD
-LB41,Shoulder Guide 2 B [LB41],MAKE,1,piece,Steel,0.17698,LB41,HOLD
-LB42,Relieved Shoulder 1 B [LB42],MAKE,1,piece,Steel,0.11754,LB42,HOLD
-LB43,Relieved Shoulder 2 B [LB43],MAKE,1,piece,Steel,0.11754,LB43,HOLD
-LB44,Shoulder Guide 5 B [LB44],MAKE,1,piece,Steel,0.07478,LB44,HOLD
-LB45,Shoulder Guide 6 B [LB45],MAKE,1,piece,Steel,0.07478,LB45,HOLD
-LB46,Long Guide 7 B [LB46],MAKE,1,piece,Steel,0.24958,LB46,HOLD
-LB47,Long Guide 8 B [LB47],MAKE,1,piece,Steel,0.24958,LB47,HOLD
-LB50,Bridge Post 1 B [LB50],MAKE,1,piece,Al,0.69667,LB50,HOLD
-LB51,Bridge Post 2 B [LB51],MAKE,1,piece,Al,0.37344,LB51,HOLD
-LB52,Bridge Post 3 B [LB52],MAKE,1,piece,Al,0.25681,LB52,HOLD
-LB53,Bridge Post 4 B [LB53],MAKE,1,piece,Al,0.51897,LB53,HOLD
-LB54,Bridge Post 5 B [LB54],MAKE,1,piece,Al,0.84479,LB54,HOLD
-LB55,Bridge Post 6 B [LB55],MAKE,1,piece,Al,0.55538,LB55,HOLD
-LB56,Motor Plate with Guide Seats B [LB56],MAKE,1,piece,Al,3.12937,LB56,HOLD
-LB57,Dog Axial Saddle B [LB57],MAKE,1,piece,Al,0.07576,LB57,HOLD
-LB58,Pin Axial Saddle B [LB58],MAKE,1,piece,Al,0.06479,LB58,HOLD
-LB59,Boot Axial Saddle B [LB59],MAKE,1,piece,Al,0.07576,LB59,HOLD
-LB68,Lower Tongue Shoe B [LB68],MAKE,1,piece,Al,4.01092,LB68,HOLD
-LB69,Upper Tongue Shoe B [LB69],MAKE,1,piece,Al,1.29664,LB69,HOLD
-LB86,Beam Mask 1 B [LB86],MAKE,1,piece,Al,0.00718,LB86,HOLD
-LB87,Beam Mask 2 B [LB87],MAKE,1,piece,Al,0.00616,LB87,HOLD
 OFA02,Keeper A | Insulating Pedestal [OFA02],MAKE,1,piece,Polymer,0.09477,OFA02,HOLD
 OFA04,Keeper A | Two Position Carrier PCB [OFA04],MAKE,1,piece,FR4,0.59099,OCA61 OCA62 OCA63 OCA64 OCA71 OCA72 OCA73 OCA74 OFA04 OJA61 OJA62 OJA63 OJA64 OJA71 OJA72 OJA73 OJA74,HOLD
-OFB02,Keeper B | Insulating Pedestal [OFB02],MAKE,1,piece,Polymer,0.09477,OFB02,HOLD
-OFB04,Keeper B | Two Position Carrier PCB [OFB04],MAKE,1,piece,FR4,0.59099,OCB61 OCB62 OCB63 OCB64 OCB71 OCB72 OCB73 OCB74 OFB04 OJB61 OJB62 OJB63 OJB64 OJB71 OJB72 OJB73 OJB74,HOLD
 SFL1,Left Sled | Rail Spine With Matched Key And Rear Wing [SFL1],MAKE,1,piece,Al,254.69037,SFL1,HOLD
 SFR1,Right Sled | Thickened Transfer Rail Spine [SFR1],MAKE,1,piece,Al,216.67084,SFR1,HOLD
 SL1,Lower Sled Yoke with Service Notch [SL1],MAKE,1,piece,Al,73.5746,SL1,HOLD
@@ -804,13 +607,6 @@ TAO,Air reference flag [TAO],MAKE,1,piece,FX,0.01209,TAN TAO,HOLD
 TARF,Two-layer sensor island 1.70 x 3.80 x 0.10 [TARF],MAKE,1,piece,FX,0.00193,TARF TARL1 TARL2 TARL3 TARL4 TARP1 TARP2 TARP3 TARP4,HOLD
 TATF,Two-layer sensor island 1.70 x 3.80 x 0.10 [TATF],MAKE,1,piece,FX,0.00178,TATF TATL1 TATL2 TATL3 TATL4,HOLD
 TAY,0.40 mm aluminium spreader [TAY],MAKE,1,piece,AL,0.0216,TAY,HOLD
-TBF,Flat inboard QBF fan-out allocation [TBF],MAKE,1,piece,FX,0.01826,TBF TBFF TBFN TBG,HOLD
-TBM,0.8 mm four-layer board [TBM],MAKE,1,piece,PCB,0.7134,TBM,HOLD
-TBO,Air reference flag [TBO],MAKE,1,piece,FX,0.01209,TBN TBO,HOLD
-TBRF,Two-layer sensor island 1.70 x 3.80 x 0.10 [TBRF],MAKE,1,piece,FX,0.00193,TBRF TBRL1 TBRL2 TBRL3 TBRL4 TBRP1 TBRP2 TBRP3 TBRP4,HOLD
-TBRY,Aluminium angle [TBRY],MAKE,1,piece,AL,0.36288,TBRY,HOLD
-TBTF,Two-layer sensor island 1.70 x 3.80 x 0.10 [TBTF],MAKE,1,piece,FX,0.00178,TBTF TBTL1 TBTL2 TBTL3 TBTL4,HOLD
-TBY,1.40 mm aluminium spreader [TBY],MAKE,1,piece,AL,0.12096,TBY,HOLD
 W1E0,Harness 1 | Fixed Overmould Grip,MAKE,1,member,PA,5.30724,W1E0,HOLD
 W1E1,Harness 1 | Moving Overmould Grip,MAKE,1,member,PA,5.30625,W1E1,HOLD
 W1H0,Harness 1 | Fixed Detachable Interposer,MAKE,1,board,TBD,1.5,W1H0,HOLD
@@ -866,27 +662,18 @@ Z10,Left Electronics Spine,MAKE,1,member,Al,184.437,Z10,HOLD
 Z20,Intermediate Drive Board Bracket,MAKE,1,member,Al,5.4432,Z20,HOLD
 Z41,Motor Head Board Bracket,MAKE,1,member,Al,12.312,Z41,HOLD
 Z42,Sensor Head Board Bracket,MAKE,1,member,Al,12.312,Z42,HOLD
-D03,Three Way Chute Manifold with Roof,PRINT,1,part,PA,28.07972,D03,HOLD
+D03,A and reject manifold with integral B blank [D03],PRINT,1,part,PA,22.958719,D03,HOLD
 E01,One-Piece Reinforced Hopper,PRINT,1,part,PETG,198.37693,E01,HOLD
 DA6,Lip Bond A [DA6],PROCESS,1,application,Acrylic,0.0014,DA6,HOLD
-DB6,Lip Bond B [DB6],PROCESS,1,application,Acrylic,0.0014,DB6,HOLD
 GR01,Manifold Seat Bond [GR01],PROCESS,1,application,Bond,0.0586,GR01,HOLD
 GR07,Upper Yoke Retaining Layer [GR07],PROCESS,1,application,Bond,0.00992,GR07,HOLD
 OFA01,Keeper A | Base Bond Film [OFA01],PROCESS,1,application,PSA,0.00445,OFA01,HOLD
 OFA03,Keeper A | Board Bond Film [OFA03],PROCESS,1,application,PSA,0.00445,OFA03,HOLD
-OFB01,Keeper B | Base Bond Film [OFB01],PROCESS,1,application,PSA,0.00445,OFB01,HOLD
-OFB03,Keeper B | Board Bond Film [OFB03],PROCESS,1,application,PSA,0.00445,OFB03,HOLD
 TARA,"Bonded lead guide, tangent root restraint [TARA]",PROCESS,1,application,EP,0.00157,TARA,HOLD
 TARE,Thermal bond 50 um [TARE],PROCESS,1,application,EP,0.00047,TARE,HOLD
 TATE,Thermal bond 50 um [TATE],PROCESS,1,application,EP,0.00047,TATE,HOLD
 TAX,Frame bond [TAX],PROCESS,1,application,EP,0.00145,TAX,HOLD
 TAZ,PCB bond [TAZ],PROCESS,1,application,EP,0.00145,TAZ,HOLD
-TBRA,"Bonded lead guide, tangent root restraint [TBRA]",PROCESS,1,application,EP,0.00157,TBRA,HOLD
-TBRE,Thermal bond 50 um [TBRE],PROCESS,1,application,EP,0.00047,TBRE,HOLD
-TBRZ,Edge bond [TBRZ],PROCESS,1,application,EP,0.00152,TBRZ,HOLD
-TBTE,Thermal bond 50 um [TBTE],PROCESS,1,application,EP,0.00047,TBTE,HOLD
-TBX,Frame bond [TBX],PROCESS,1,application,EP,0.00232,TBX,HOLD
-TBZ,Angle + board bond [TBZ],PROCESS,1,application,EP,0.00232,TBZ,HOLD
 WHA01,Comb bond 01 [WHA01],PROCESS,1,application,TBD,0.01546,WHA01,HOLD
 WHA02,Comb bond 02 [WHA02],PROCESS,1,application,TBD,0.01546,WHA02,HOLD
 WHA03,Comb bond 03 [WHA03],PROCESS,1,application,TBD,0.01546,WHA03,HOLD
@@ -914,7 +701,6 @@ WXB1,Window perimeter seal 1 [WXB1],PROCESS,1,application,TBD,0.00071,WXB1,HOLD
 WXB2,Window perimeter seal 2 [WXB2],PROCESS,1,application,TBD,0.00071,WXB2,HOLD
 WXG,Patterned flex bond [WXG],PROCESS,1,application,TBD,0.01827,WXG,HOLD
 CA32,Cartridge A | Offset Perimeter Gasket,RESERVE,1,allowance,Seal,0.14423,CA32,HOLD
-CB32,Cartridge B | Offset Perimeter Gasket,RESERVE,1,allowance,Seal,0.14423,CB32,HOLD
 CF11,Cartridge Face Gasket,RESERVE,1,allowance,Seal,0.11963,CF11,HOLD
 D12,Reject Lower Throat Seal,RESERVE,1,allowance,Seal,0.08802,D12,HOLD
 D13,Reject Upper Throat Seal,RESERVE,1,allowance,Seal,0.07429,D13,HOLD
@@ -925,11 +711,6 @@ EA26,Lift A | Return Spring Envelope 2,RESERVE,1,allowance,TBD,0.075,EA26,HOLD
 EA27,Lift A | Return Spring Envelope 3,RESERVE,1,allowance,TBD,0.075,EA27,HOLD
 EA28,Lift A | Return Spring Envelope 4,RESERVE,1,allowance,TBD,0.075,EA28,HOLD
 EA32,Lift A | Bed Position Sensor Envelope,RESERVE,1,allowance,TBD,0.35,EA32,HOLD
-EB25,Lift B | Return Spring Envelope 1,RESERVE,1,allowance,TBD,0.075,EB25,HOLD
-EB26,Lift B | Return Spring Envelope 2,RESERVE,1,allowance,TBD,0.075,EB26,HOLD
-EB27,Lift B | Return Spring Envelope 3,RESERVE,1,allowance,TBD,0.075,EB27,HOLD
-EB28,Lift B | Return Spring Envelope 4,RESERVE,1,allowance,TBD,0.075,EB28,HOLD
-EB32,Lift B | Bed Position Sensor Envelope,RESERVE,1,allowance,TBD,0.35,EB32,HOLD
 GE11,Index Pickup Flex Reserve [GE11],RESERVE,1,allowance,Sensor,0.12972,GE11,HOLD
 GE12,Three Phase Flex Reserve [GE12],RESERVE,1,allowance,Sensor,0.01504,GE12,HOLD
 GE21,Shutter Sensor Strip 1 [GE21],RESERVE,1,allowance,Sensor,0.0322,GE21,HOLD
@@ -964,17 +745,12 @@ L212,Travel 2 | Depth Limit Switch,RESERVE,1,allowance,TBD,7.0,L212,HOLD
 LA124,Evidence Circuit Reserve 1 A [LA124],RESERVE,1,allowance,Cell,1.2114,LA124,HOLD
 LA125,Evidence Circuit Reserve 2 A [LA125],RESERVE,1,allowance,Cell,1.2114,LA125,HOLD
 LA126,FPC Breakout Reserve A [LA126],RESERVE,1,allowance,Board,0.26236,LA126,HOLD
-LB124,Evidence Circuit Reserve 1 B [LB124],RESERVE,1,allowance,Cell,1.2114,LB124,HOLD
-LB125,Evidence Circuit Reserve 2 B [LB125],RESERVE,1,allowance,Cell,1.2114,LB125,HOLD
-LB126,FPC Breakout Reserve B [LB126],RESERVE,1,allowance,Board,0.26236,LB126,HOLD
 LK03,K106 | Twin Fibre Emitter Reserve,RESERVE,1,allowance,TBD,1.0,LK03,HOLD
 LK05,K106 | Twin Fibre Receiver Reserve,RESERVE,1,allowance,TBD,1.0,LK05,HOLD
 LK07,T02 | Twin Fibre Emitter Reserve,RESERVE,1,allowance,TBD,1.0,LK07,HOLD
 LK09,T02 | Twin Fibre Receiver Reserve,RESERVE,1,allowance,TBD,1.0,LK09,HOLD
 MA05,Keeper A | Motor and Brake Envelope,RESERVE,1,allowance,TBD,7.12819,MA04 MA05,HOLD
 MA08,Keeper A | Gate Sensor Envelope,RESERVE,1,allowance,TBD,0.25,MA08,HOLD
-MB05,Keeper B | Motor and Brake Envelope,RESERVE,1,allowance,TBD,7.12819,MB04 MB05,HOLD
-MB08,Keeper B | Gate Sensor Envelope,RESERVE,1,allowance,TBD,0.25,MB08,HOLD
 RG06,Compression Spring Envelope 1,RESERVE,1,allowance,Steel,0.39107,RG06,HOLD
 RG07,Compression Spring Envelope 2,RESERVE,1,allowance,Steel,0.39107,RG07,HOLD
 RG08,Compression Spring Envelope 3,RESERVE,1,allowance,Steel,0.39107,RG08,HOLD
@@ -984,9 +760,6 @@ T16,Transfer | Compliant liner allowance T16,RESERVE,1,allowance,TBD,0.01459,T16
 T17,Transfer | Compliant liner allowance T17,RESERVE,1,allowance,TBD,0.01459,T17,HOLD
 TAJ,Bridge + fine lead hybrid termination [TAJ],RESERVE,1,allowance,HY,0.0508,TAJ,HOLD
 TAK,Flex launch to QAF [TAK],RESERVE,1,allowance,HY,0.02785,TAK,HOLD
-TBE,Fine lead termination [TBE],RESERVE,1,allowance,HY,0.00853,TBE,HOLD
-TBJ,Bridge termination [TBJ],RESERVE,1,allowance,HY,0.02317,TBJ,HOLD
-TBK,Flex launch to QBF [TBK],RESERVE,1,allowance,HY,0.02499,TBK,HOLD
 WB37,Reserved second pick-up port [WB37],RESERVE,1,allowance,TBD,0.0,WB37,HOLD
 WBT,Electrically insulating heat pad [WBT],RESERVE,1,allowance,TBD,1.0101,WBT,HOLD
 WRF1,M2 x 4 head reserve 1 [WRF1],RESERVE,1,allowance,TBD,0.2767,WRF1,HOLD
@@ -1012,16 +785,6 @@ CA39,Keeper A | Secondary Home Gate,SPECIAL,1,member,Al,36.61821,CA39,HOLD
 CA40,Keeper A | Dock Screw 1,SPECIAL,1,screw,Steel,0.34839,CA40,HOLD
 CA41,Keeper A | Dock Screw 2,SPECIAL,1,screw,Steel,0.34839,CA41,HOLD
 CA60,Captured Cushion A [CA60],SPECIAL,1,piece,PU,0.01063,CA60,HOLD
-CB03,Titanium Inlet Seal Shoe B [CB03],SPECIAL,1,member,TIMETAL 6-4,0.41146,CB03,HOLD
-CB07,Long Key Pin B [CB07],SPECIAL,1,piece,Steel,0.67976,CB07,HOLD
-CB27,Scale B | Cell Bolt 1,SPECIAL,1,screw,Steel,0.77025,CB27,HOLD
-CB28,Scale B | Cell Bolt 2,SPECIAL,1,screw,Steel,0.77025,CB28,HOLD
-CB37,Keeper B | Removable Cam Follower,SPECIAL,1,member,Steel,0.11272,CB37,HOLD
-CB38,Keeper B | Captive Slotted Cam,SPECIAL,1,member,Bronze,3.74476,CB38,HOLD
-CB39,Keeper B | Secondary Home Gate,SPECIAL,1,member,Al,32.49891,CB39,HOLD
-CB40,Keeper B | Dock Screw 1,SPECIAL,1,screw,Steel,0.34839,CB40,HOLD
-CB41,Keeper B | Dock Screw 2,SPECIAL,1,screw,Steel,0.34839,CB41,HOLD
-CB60,Captured Cushion B [CB60],SPECIAL,1,piece,PU,0.01063,CB60,HOLD
 CF01,Blended Key Overflow Sleeve,SPECIAL,1,member,Al,29.38936,CF01,HOLD
 CF02,Overflow Sleeve Retainer 1,SPECIAL,1,member,Steel,0.05729,CF02,HOLD
 CF03,Cartridge Countersunk Screw 1,SPECIAL,1,screw,Steel,0.17118,CF03,HOLD
@@ -1041,23 +804,14 @@ D10,Early Fraction Sump,SPECIAL,1,member,PC,35.0304,D10,HOLD
 D11,Reject Lid,SPECIAL,1,member,Al,10.23049,D11,HOLD
 D14,Reject Check Slide,SPECIAL,1,member,Steel,2.41152,D14,HOLD
 DA5,Boot Contact Lip A [DA5],SPECIAL,1,piece,PU/PET,0.00703,DA5,HOLD
-DB5,Boot Contact Lip B [DB5],SPECIAL,1,piece,PU/PET,0.00703,DB5,HOLD
 DK01,Dock A | Seat Foot Shoulder Screw DK01,SPECIAL,1,screw,Steel,0.47877,DK01,HOLD
 DK02,Dock A | Seat Foot Shoulder Screw DK02,SPECIAL,1,screw,Steel,0.47877,DK02,HOLD
 DK03,Dock A | Seat Foot Shoulder Screw DK03,SPECIAL,1,screw,Steel,0.47877,DK03,HOLD
 DK04,Dock A | Drive Saddle Shoulder Screw DK04,SPECIAL,1,screw,Steel,0.3241,DK04,HOLD
-DK05,Dock B | Seat Foot Shoulder Screw DK05,SPECIAL,1,screw,Steel,0.47877,DK05,HOLD
-DK06,Dock B | Seat Foot Shoulder Screw DK06,SPECIAL,1,screw,Steel,0.47877,DK06,HOLD
-DK07,Dock B | Seat Foot Shoulder Screw DK07,SPECIAL,1,screw,Steel,0.47877,DK07,HOLD
-DK08,Dock B | Drive Saddle Shoulder Screw DK08,SPECIAL,1,screw,Steel,0.3241,DK08,HOLD
 DK17,Dock A | Yoke Lap Shoulder Screw DK17,SPECIAL,1,screw,Steel,0.27413,DK17,HOLD
 DK18,Dock A | Yoke Lap Shoulder Screw DK18,SPECIAL,1,screw,Steel,0.27413,DK18,HOLD
 DK19,Dock A | Yoke Lap Shoulder Screw DK19,SPECIAL,1,screw,Steel,0.27413,DK19,HOLD
 DK20,Dock A | Yoke Lap Shoulder Screw DK20,SPECIAL,1,screw,Steel,0.27413,DK20,HOLD
-DK21,Dock B | Yoke Lap Shoulder Screw DK21,SPECIAL,1,screw,Steel,0.27413,DK21,HOLD
-DK22,Dock B | Yoke Lap Shoulder Screw DK22,SPECIAL,1,screw,Steel,0.27413,DK22,HOLD
-DK23,Dock B | Yoke Lap Shoulder Screw DK23,SPECIAL,1,screw,Steel,0.27413,DK23,HOLD
-DK24,Dock B | Yoke Lap Shoulder Screw DK24,SPECIAL,1,screw,Steel,0.27413,DK24,HOLD
 E02,Motor Deck With Two Sight Ports,SPECIAL,1,member,Al,85.54419,E02,HOLD
 E03,Stripper Hub,SPECIAL,1,member,Al,15.69213,E03,HOLD
 E05,Narrow Window Overflow Housing,SPECIAL,1,member,Al,54.67497,E05,HOLD
@@ -1085,32 +839,6 @@ EA41,Scale A | Cover slotted screw M1.6 x 6 2 [EA41],SPECIAL,1,piece,A2,0.11556,
 EA42,Scale A | Cover slotted screw M1.6 x 6 3 [EA42],SPECIAL,1,piece,A2,0.11556,EA42,HOLD
 EA43,Scale A | Cover slotted screw M1.6 x 6 4 [EA43],SPECIAL,1,piece,A2,0.11556,EA43,HOLD
 EA46,Scale A | Axial drag spring envelope [EA46],SPECIAL,1,piece,Spring,0.0954,EA46,HOLD
-EB02,Lift B | First Idler,SPECIAL,1,member,Steel,0.36529,EB02,HOLD
-EB03,Lift B | Second Idler,SPECIAL,1,member,Steel,0.36529,EB03,HOLD
-EB09,Lift B | Motor Screw 1,SPECIAL,1,screw,Steel,0.1873,EB09,HOLD
-EB10,Lift B | Motor Screw 2,SPECIAL,1,screw,Steel,0.1873,EB10,HOLD
-EB11,Dock B | Drive Post Shoulder Screw EB11,SPECIAL,1,screw,Steel,0.24086,EB11,HOLD
-EB12,Dock B | Drive Post Shoulder Screw EB12,SPECIAL,1,screw,Steel,0.24086,EB12,HOLD
-EB15,Lift B | Journal Cap 1,SPECIAL,1,member,Al,0.12134,EB15,HOLD
-EB17,Lift B | Cap Screw 1,SPECIAL,1,screw,Steel,0.05108,EB17,HOLD
-EB18,Lift B | Cap Screw 2,SPECIAL,1,screw,Steel,0.05108,EB18,HOLD
-EB19,Lift B | Cap Screw 3,SPECIAL,1,screw,Steel,0.05108,EB19,HOLD
-EB20,Lift B | Cap Screw 4,SPECIAL,1,screw,Steel,0.05108,EB20,HOLD
-EB21,Lift B | Guide Pin 1,SPECIAL,1,member,Steel,0.41401,EB21,HOLD
-EB22,Lift B | Guide Pin 2,SPECIAL,1,member,Steel,0.41401,EB22,HOLD
-EB23,Lift B | Guide Pin 3,SPECIAL,1,member,Steel,0.41401,EB23,HOLD
-EB24,Lift B | Guide Pin 4,SPECIAL,1,member,Steel,0.41401,EB24,HOLD
-EB29,Lift B | Detent Plunger,SPECIAL,1,member,Steel,0.17873,EB29,HOLD
-EB30,Scale B | Soft index follower spring envelope [EB30],SPECIAL,1,piece,Spring,0.04538,EB30,HOLD
-EB31,Lift B | Detent Plug,SPECIAL,1,member,Steel,0.33761,EB31,HOLD
-EB38,Scale B | Preload wave spring envelope [EB38],SPECIAL,1,piece,Wave,0.27066,EB38,HOLD
-EB40,Scale B | Cover slotted screw M1.6 x 6 1 [EB40],SPECIAL,1,piece,A2,0.11556,EB40,HOLD
-EB41,Scale B | Cover slotted screw M1.6 x 6 2 [EB41],SPECIAL,1,piece,A2,0.11556,EB41,HOLD
-EB42,Scale B | Cover slotted screw M1.6 x 6 3 [EB42],SPECIAL,1,piece,A2,0.11556,EB42,HOLD
-EB43,Scale B | Cover slotted screw M1.6 x 6 4 [EB43],SPECIAL,1,piece,A2,0.11556,EB43,HOLD
-EB46,Scale B | Axial drag spring envelope [EB46],SPECIAL,1,piece,Spring,0.0954,EB46,HOLD
-F101,Feed 1 | Feed Screw With Double Flat End,SPECIAL,1,shaft,Steel,487.51013,F101,HOLD
-F103,Feed 1 | Floating Bearing Plate,SPECIAL,1,member,Al,19.73963,F103,HOLD
 F105,Feed 1 | Primary Thrust Liner,SPECIAL,1,member,Al,11.26422,F105,HOLD
 F106,Feed 1 | Primary Upper Bearing Cap,SPECIAL,1,member,Al,36.88934,F106,HOLD
 F107,Feed 1 | Brake Plate With Post Pilots,SPECIAL,1,member,Al,18.53096,F107,HOLD
@@ -1123,8 +851,6 @@ F111,Feed 1 | Motor Flange With Post Pilots,SPECIAL,1,member,Al,25.51581,F111,HO
 F113,Feed 1 | Nut Carrier,SPECIAL,1,member,Al,35.82972,F113,HOLD
 F1141,Feed 1 | Nut Retainer 1,SPECIAL,1,member,Al,7.29689,F1141,HOLD
 F1142,Feed 1 | Nut Retainer 2,SPECIAL,1,member,Al,7.29689,F1142,HOLD
-F201,Feed 2 | Feed Screw With Double Flat End,SPECIAL,1,shaft,Steel,487.51013,F201,HOLD
-F203,Feed 2 | Floating Bearing Plate,SPECIAL,1,member,Al,19.73963,F203,HOLD
 F205,Feed 2 | Thrust Bore Liner,SPECIAL,1,member,Al,11.26422,F205,HOLD
 F206,Feed 2 | Secondary Cap With Outer Race Seat,SPECIAL,1,member,Al,29.11728,F206,HOLD
 F207,Feed 2 | Brake Plate With Post Pilots,SPECIAL,1,member,Al,21.55865,F207,HOLD
@@ -1401,51 +1127,6 @@ LA91,Up Electrode Carrier A [LA91],SPECIAL,1,piece,Board,0.0403,LA91,HOLD
 LA95,Closed Witness Tongue A [LA95],SPECIAL,1,piece,Board,0.1677,LA95,HOLD
 LA96,Open Witness Tongue A [LA96],SPECIAL,1,piece,Board,0.03584,LA96,HOLD
 LA99,Socket Proof Board A [LA99],SPECIAL,1,piece,Board,0.02381,LA99,HOLD
-LB01,Cap Screw M1p2 Trial 1 B [LB01],SPECIAL,1,piece,Steel,0.05996,LB01,HOLD
-LB02,Cap Screw M1p2 Trial 2 B [LB02],SPECIAL,1,piece,Steel,0.05996,LB02,HOLD
-LB03,Cap Screw M1p2 Trial 3 B [LB03],SPECIAL,1,piece,Steel,0.05996,LB03,HOLD
-LB04,Cap Screw M1p2 Trial 4 B [LB04],SPECIAL,1,piece,Steel,0.05996,LB04,HOLD
-LB07,Pickup Head Screw M1p6 Trial B [LB07],SPECIAL,1,piece,Steel,0.07586,LB07,HOLD
-LB09,Return Spring Envelope B [LB09],SPECIAL,1,piece,Wire,0.01687,LB09,HOLD
-LB100,Boot Datum Pad B [LB100],SPECIAL,1,piece,Board,0.15052,LB100,HOLD
-LB102,Bar Proof Board B [LB102],SPECIAL,1,piece,Board,0.0368,LB102,HOLD
-LB104,Socket Index Board B [LB104],SPECIAL,1,piece,Board,0.04476,LB104,HOLD
-LB108,Fork Return Spring 1 B [LB108],SPECIAL,1,piece,Wire,0.01346,LB108,HOLD
-LB109,Fork Return Spring 2 B [LB109],SPECIAL,1,piece,Wire,0.01346,LB109,HOLD
-LB120,Outboard Carrier B [LB120],SPECIAL,1,piece,Board,2.201,LB120,HOLD
-LB129,External Z32 Landing B [LB129],SPECIAL,1,piece,Board,0.03476,LB129,HOLD
-LB134,Static Proof Flex B [LB134],SPECIAL,1,piece,Flex,0.263,LB134,HOLD
-LB136,Vertical Backing B [LB136],SPECIAL,1,piece,Board,0.29083,LB136,HOLD
-LB141,Capture Pin 1 B [LB141],SPECIAL,1,piece,Steel,0.01305,LB141,HOLD
-LB142,Capture Pin 2 B [LB142],SPECIAL,1,piece,Steel,0.01305,LB142,HOLD
-LB143,Capture Pin 3 B [LB143],SPECIAL,1,piece,Steel,0.01305,LB143,HOLD
-LB144,CI 006A 01 S Candidate 1 B [LB144],SPECIAL,1,piece,302SS,0.00337,LB144,HOLD
-LB145,CI 006A 01 S Candidate 2 B [LB145],SPECIAL,1,piece,302SS,0.00337,LB145,HOLD
-LB146,CI 006A 01 S Candidate 3 B [LB146],SPECIAL,1,piece,302SS,0.00337,LB146,HOLD
-LB147,Captive Load Shim 1 B [LB147],SPECIAL,1,piece,Steel,0.00225,LB147,HOLD
-LB148,Captive Load Shim 2 B [LB148],SPECIAL,1,piece,Steel,0.00075,LB148,HOLD
-LB149,Captive Load Shim 3 B [LB149],SPECIAL,1,piece,Steel,0.0015,LB149,HOLD
-LB60,Pin Motor Screw 1 B [LB60],SPECIAL,1,piece,Steel,0.05689,LB60,HOLD
-LB61,Pin Motor Screw 2 B [LB61],SPECIAL,1,piece,Steel,0.05689,LB61,HOLD
-LB62,Dog Motor Screw 1 B [LB62],SPECIAL,1,piece,Steel,0.05689,LB62,HOLD
-LB63,Dog Motor Screw 2 B [LB63],SPECIAL,1,piece,Steel,0.05689,LB63,HOLD
-LB64,Lid Motor Screw 1 B [LB64],SPECIAL,1,piece,Steel,0.05689,LB64,HOLD
-LB65,Lid Motor Screw 2 B [LB65],SPECIAL,1,piece,Steel,0.05689,LB65,HOLD
-LB66,Boot Motor Screw 1 B [LB66],SPECIAL,1,piece,Steel,0.05689,LB66,HOLD
-LB67,Boot Motor Screw 2 B [LB67],SPECIAL,1,piece,Steel,0.05689,LB67,HOLD
-LB70,Clamp Screw M2 Trial 1 B [LB70],SPECIAL,1,piece,Steel,0.30303,LB70,HOLD
-LB71,Clamp Screw M2 Trial 2 B [LB71],SPECIAL,1,piece,Steel,0.30303,LB71,HOLD
-LB72,Clamp Screw M2 Trial 3 B [LB72],SPECIAL,1,piece,Steel,0.30303,LB72,HOLD
-LB73,Clamp Screw M2 Trial 4 B [LB73],SPECIAL,1,piece,Steel,0.30303,LB73,HOLD
-LB80,Stop Sight Glass 1 B [LB80],SPECIAL,1,piece,Window,0.00477,LB80,HOLD
-LB81,Stop Sight Glass 2 B [LB81],SPECIAL,1,piece,Window,0.00477,LB81,HOLD
-LB88,Source Board B [LB88],SPECIAL,1,piece,Board,0.02656,LB88,HOLD
-LB89,Receiver Board B [LB89],SPECIAL,1,piece,Board,0.04115,LB89,HOLD
-LB90,Relieved Down Electrode Carrier B [LB90],SPECIAL,1,piece,Board,0.04241,LB90,HOLD
-LB91,Up Electrode Carrier B [LB91],SPECIAL,1,piece,Board,0.0403,LB91,HOLD
-LB95,Closed Witness Tongue B [LB95],SPECIAL,1,piece,Board,0.1677,LB95,HOLD
-LB96,Open Witness Tongue B [LB96],SPECIAL,1,piece,Board,0.03584,LB96,HOLD
-LB99,Socket Proof Board B [LB99],SPECIAL,1,piece,Board,0.02381,LB99,HOLD
 LK04,Joint LK04 | LK03 to K106,SPECIAL,1,screw,Steel,0.07721,LK04,HOLD
 LK06,Joint LK06 | LK05 to K106,SPECIAL,1,screw,Steel,0.07721,LK06,HOLD
 LK08,Joint LK08 | LK07 to T02,SPECIAL,1,screw,Steel,0.07721,LK08,HOLD
@@ -1453,9 +1134,6 @@ LK10,Joint LK10 | LK09 to T02,SPECIAL,1,screw,Steel,0.07721,LK10,HOLD
 MA01,Keeper A | Lead Screw,SPECIAL,1,member,Steel,0.93689,MA01,HOLD
 MA02,Keeper A | Screw Gear,SPECIAL,1,member,POM,0.13805,MA02,HOLD
 MA03,Keeper A | Motor Gear,SPECIAL,1,member,POM,0.14383,MA03,HOLD
-MB01,Keeper B | Lead Screw,SPECIAL,1,member,Steel,0.93689,MB01,HOLD
-MB02,Keeper B | Screw Gear,SPECIAL,1,member,POM,0.13805,MB02,HOLD
-MB03,Keeper B | Motor Gear,SPECIAL,1,member,POM,0.14383,MB03,HOLD
 P04,Pilot Crown Adapter,SPECIAL,1,piece,Steel,38.66477,P04,HOLD
 P05,Pilot Barrel With Drive Pockets,SPECIAL,1,member,Al,524.25705,P05,HOLD
 P06,Spoil Flight,SPECIAL,1,member,Al,6.63392,P06,HOLD
@@ -1510,10 +1188,6 @@ QA01,Scale A | Contact Leaf,SPECIAL,1,member,Steel,0.13681,QA01,HOLD
 QA02,Scale A | Leaf Clamp,SPECIAL,1,member,Steel,0.14231,QA02,HOLD
 QA03,Scale A | Leaf Screw 1,SPECIAL,1,screw,Steel,0.07968,QA03,HOLD
 QA04,Scale A | Leaf Screw 2,SPECIAL,1,screw,Steel,0.07968,QA04,HOLD
-QB01,Scale B | Contact Leaf,SPECIAL,1,member,Steel,0.13681,QB01,HOLD
-QB02,Scale B | Leaf Clamp,SPECIAL,1,member,Steel,0.14231,QB02,HOLD
-QB03,Scale B | Leaf Screw 1,SPECIAL,1,screw,Steel,0.07968,QB03,HOLD
-QB04,Scale B | Leaf Screw 2,SPECIAL,1,screw,Steel,0.07968,QB04,HOLD
 RB01,Deep Relief Twelve Edge Crown,SPECIAL,1,piece,Steel,18.633,RB01,HOLD
 RB02,Positive X Upper Lip Shutter,SPECIAL,1,piece,Steel,2.60383,RB02,HOLD
 RB12,Wide Throat Liner With Integral Bearing Cup,SPECIAL,1,member,Al,38.73065,RB12,HOLD
@@ -1642,3 +1316,119 @@ H2LBobbin,Reserve 2 | Release Winding Envelope [H2LBobbin],RESERVE,1,allowance,I
 H2LPlunger,Reserve 2 | Radial Friction Plunger [H2LPlunger],MAKE,1,piece,Magnetic steel,0.17954,H2LPlunger,HOLD
 H2LReturn,Reserve 2 | Plunger Return Spring [H2LReturn],BUY,1,piece,Spring steel,0.0138,H2LReturn,HOLD
 H2LWasher,Reserve 2 | Pole Face Spacer Layer [H2LWasher],FINISH,1,piece,Nonmagnetic layer,0.0016,H2LWasher,HOLD
+F101,Feed 1 | Screw with integral lower double-D journal,PROTOTYPE,1,piece,See Brake,491.6743249,F101,HOLD
+RB1W,Feed 1 | Inlet wiper nominal contact,PROTOTYPE,1,piece,See Brake,0.1293858,RB1W,HOLD
+RB1H,Feed 1 | Splash shroud stainless,PROTOTYPE,1,piece,See Brake,5.483219,RB1H,HOLD
+RB1B,Feed 1 | Shroud bond on rear yoke,PROTOTYPE,1,piece,See Brake,0.1134677,RB1B,HOLD
+RB1M1,Feed 1 | M2.5 x 10 reaction fastener,PROTOTYPE,1,piece,See Brake,0.662107,RB1M1,HOLD
+RB1M2,Feed 1 | M2.5 x 10 reaction fastener,PROTOTYPE,1,piece,See Brake,0.662107,RB1M2,HOLD
+RB1M3,Feed 1 | M2.5 x 10 reaction fastener,PROTOTYPE,1,piece,See Brake,0.662107,RB1M3,HOLD
+RB1M4,Feed 1 | M2.5 x 10 reaction fastener,PROTOTYPE,1,piece,See Brake,0.662107,RB1M4,HOLD
+F103,Feed 1 | Floating bearing plate with brake pattern,PROTOTYPE,1,piece,See Brake,19.315515,F103,HOLD
+RB1R1,Feed 1 | Sliding double-D disc 1,PROTOTYPE,1,piece,See Brake,1.7355754,RB1R1,HOLD
+RB1P1A,Feed 1 | Bonded friction facing 1A,PROTOTYPE,1,piece,See Brake,0.1050549,RB1P1A,HOLD
+RB1P1B,Feed 1 | Bonded friction facing 1B,PROTOTYPE,1,piece,See Brake,0.1050549,RB1P1B,HOLD
+RB1R2,Feed 1 | Sliding double-D disc 2,PROTOTYPE,1,piece,See Brake,1.7355754,RB1R2,HOLD
+RB1P2A,Feed 1 | Bonded friction facing 2A,PROTOTYPE,1,piece,See Brake,0.1050549,RB1P2A,HOLD
+RB1P2B,Feed 1 | Bonded friction facing 2B,PROTOTYPE,1,piece,See Brake,0.1050549,RB1P2B,HOLD
+RB1R3,Feed 1 | Sliding double-D disc 3,PROTOTYPE,1,piece,See Brake,1.7355754,RB1R3,HOLD
+RB1P3A,Feed 1 | Bonded friction facing 3A,PROTOTYPE,1,piece,See Brake,0.1050549,RB1P3A,HOLD
+RB1P3B,Feed 1 | Bonded friction facing 3B,PROTOTYPE,1,piece,See Brake,0.1050549,RB1P3B,HOLD
+RB1R4,Feed 1 | Sliding double-D disc 4,PROTOTYPE,1,piece,See Brake,1.7355754,RB1R4,HOLD
+RB1P4A,Feed 1 | Bonded friction facing 4A,PROTOTYPE,1,piece,See Brake,0.1050549,RB1P4A,HOLD
+RB1P4B,Feed 1 | Bonded friction facing 4B,PROTOTYPE,1,piece,See Brake,0.1050549,RB1P4B,HOLD
+RB1R5,Feed 1 | Sliding double-D disc 5,PROTOTYPE,1,piece,See Brake,1.7355754,RB1R5,HOLD
+RB1P5A,Feed 1 | Bonded friction facing 5A,PROTOTYPE,1,piece,See Brake,0.1050549,RB1P5A,HOLD
+RB1P5B,Feed 1 | Bonded friction facing 5B,PROTOTYPE,1,piece,See Brake,0.1050549,RB1P5B,HOLD
+RB1R6,Feed 1 | Sliding double-D disc 6,PROTOTYPE,1,piece,See Brake,1.7355754,RB1R6,HOLD
+RB1P6A,Feed 1 | Bonded friction facing 6A,PROTOTYPE,1,piece,See Brake,0.1050549,RB1P6A,HOLD
+RB1P6B,Feed 1 | Bonded friction facing 6B,PROTOTYPE,1,piece,See Brake,0.1050549,RB1P6B,HOLD
+RB1L1,Feed 1 | Release coil terminal 1,PROTOTYPE,1,piece,See Brake,0.0072964,RB1L1,HOLD
+RB1L2,Feed 1 | Release coil terminal 2,PROTOTYPE,1,piece,See Brake,0.0072964,RB1L2,HOLD
+RB1E,Feed 1 | Insulating lead gland,PROTOTYPE,1,piece,See Brake,0.0257778,RB1E,HOLD
+RB1C,Feed 1 | Potted 24 V release winding,PROTOTYPE,1,piece,See Brake,8.7604794,RB1C,HOLD
+RB1G1,Feed 1 | Spacer and guide sleeve,PROTOTYPE,1,piece,See Brake,0.1770479,RB1G1,HOLD
+RB1T1,Feed 1 | Slotted tie and guide M2,PROTOTYPE,1,piece,See Brake,0.737387,RB1T1,HOLD
+RB1G2,Feed 1 | Spacer and guide sleeve,PROTOTYPE,1,piece,See Brake,0.1770479,RB1G2,HOLD
+RB1T2,Feed 1 | Slotted tie and guide M2,PROTOTYPE,1,piece,See Brake,0.737387,RB1T2,HOLD
+RB1G3,Feed 1 | Spacer and guide sleeve,PROTOTYPE,1,piece,See Brake,0.1770479,RB1G3,HOLD
+RB1T3,Feed 1 | Slotted tie and guide M2,PROTOTYPE,1,piece,See Brake,0.737387,RB1T3,HOLD
+RB1S1,Feed 1 | Application spring 1,PROTOTYPE,1,piece,See Brake,0.0985179,RB1S1,HOLD
+RB1S2,Feed 1 | Application spring 2,PROTOTYPE,1,piece,See Brake,0.0985179,RB1S2,HOLD
+RB1S3,Feed 1 | Application spring 3,PROTOTYPE,1,piece,See Brake,0.0985179,RB1S3,HOLD
+RB1S4,Feed 1 | Application spring 4,PROTOTYPE,1,piece,See Brake,0.0985179,RB1S4,HOLD
+RB1S5,Feed 1 | Application spring 5,PROTOTYPE,1,piece,See Brake,0.0985179,RB1S5,HOLD
+RB1S6,Feed 1 | Application spring 6,PROTOTYPE,1,piece,See Brake,0.0985179,RB1S6,HOLD
+RB1F,Feed 1 | Reaction and fixed friction plate,PROTOTYPE,1,piece,See Brake,23.157642,RB1F,HOLD
+RB1D1,Feed 1 | Floating intermediate stator 1,PROTOTYPE,1,piece,See Brake,3.2616247,RB1D1,HOLD
+RB1D2,Feed 1 | Floating intermediate stator 2,PROTOTYPE,1,piece,See Brake,3.2616247,RB1D2,HOLD
+RB1D3,Feed 1 | Floating intermediate stator 3,PROTOTYPE,1,piece,See Brake,3.2616247,RB1D3,HOLD
+RB1D4,Feed 1 | Floating intermediate stator 4,PROTOTYPE,1,piece,See Brake,3.2616247,RB1D4,HOLD
+RB1D5,Feed 1 | Floating intermediate stator 5,PROTOTYPE,1,piece,See Brake,3.2616247,RB1D5,HOLD
+RB1A,Feed 1 | Sliding armature,PROTOTYPE,1,piece,See Brake,13.7983387,RB1A,HOLD
+RB1Y,Feed 1 | Annular release yoke,PROTOTYPE,1,piece,See Brake,46.3574546,RB1Y,HOLD
+F201,Feed 2 | Screw with integral lower double-D journal,PROTOTYPE,1,piece,See Brake,491.6743249,F201,HOLD
+RB2W,Feed 2 | Inlet wiper nominal contact,PROTOTYPE,1,piece,See Brake,0.1293858,RB2W,HOLD
+RB2H,Feed 2 | Splash shroud stainless,PROTOTYPE,1,piece,See Brake,5.483219,RB2H,HOLD
+RB2B,Feed 2 | Shroud bond on rear yoke,PROTOTYPE,1,piece,See Brake,0.1134677,RB2B,HOLD
+RB2M1,Feed 2 | M2.5 x 10 reaction fastener,PROTOTYPE,1,piece,See Brake,0.662107,RB2M1,HOLD
+RB2M2,Feed 2 | M2.5 x 10 reaction fastener,PROTOTYPE,1,piece,See Brake,0.662107,RB2M2,HOLD
+RB2M3,Feed 2 | M2.5 x 10 reaction fastener,PROTOTYPE,1,piece,See Brake,0.662107,RB2M3,HOLD
+RB2M4,Feed 2 | M2.5 x 10 reaction fastener,PROTOTYPE,1,piece,See Brake,0.662107,RB2M4,HOLD
+F203,Feed 2 | Floating bearing plate with brake pattern,PROTOTYPE,1,piece,See Brake,19.315515,F203,HOLD
+RB2R1,Feed 2 | Sliding double-D disc 1,PROTOTYPE,1,piece,See Brake,1.7355754,RB2R1,HOLD
+RB2P1A,Feed 2 | Bonded friction facing 1A,PROTOTYPE,1,piece,See Brake,0.1050549,RB2P1A,HOLD
+RB2P1B,Feed 2 | Bonded friction facing 1B,PROTOTYPE,1,piece,See Brake,0.1050549,RB2P1B,HOLD
+RB2R2,Feed 2 | Sliding double-D disc 2,PROTOTYPE,1,piece,See Brake,1.7355754,RB2R2,HOLD
+RB2P2A,Feed 2 | Bonded friction facing 2A,PROTOTYPE,1,piece,See Brake,0.1050549,RB2P2A,HOLD
+RB2P2B,Feed 2 | Bonded friction facing 2B,PROTOTYPE,1,piece,See Brake,0.1050549,RB2P2B,HOLD
+RB2R3,Feed 2 | Sliding double-D disc 3,PROTOTYPE,1,piece,See Brake,1.7355754,RB2R3,HOLD
+RB2P3A,Feed 2 | Bonded friction facing 3A,PROTOTYPE,1,piece,See Brake,0.1050549,RB2P3A,HOLD
+RB2P3B,Feed 2 | Bonded friction facing 3B,PROTOTYPE,1,piece,See Brake,0.1050549,RB2P3B,HOLD
+RB2R4,Feed 2 | Sliding double-D disc 4,PROTOTYPE,1,piece,See Brake,1.7355754,RB2R4,HOLD
+RB2P4A,Feed 2 | Bonded friction facing 4A,PROTOTYPE,1,piece,See Brake,0.1050549,RB2P4A,HOLD
+RB2P4B,Feed 2 | Bonded friction facing 4B,PROTOTYPE,1,piece,See Brake,0.1050549,RB2P4B,HOLD
+RB2R5,Feed 2 | Sliding double-D disc 5,PROTOTYPE,1,piece,See Brake,1.7355754,RB2R5,HOLD
+RB2P5A,Feed 2 | Bonded friction facing 5A,PROTOTYPE,1,piece,See Brake,0.1050549,RB2P5A,HOLD
+RB2P5B,Feed 2 | Bonded friction facing 5B,PROTOTYPE,1,piece,See Brake,0.1050549,RB2P5B,HOLD
+RB2R6,Feed 2 | Sliding double-D disc 6,PROTOTYPE,1,piece,See Brake,1.7355754,RB2R6,HOLD
+RB2P6A,Feed 2 | Bonded friction facing 6A,PROTOTYPE,1,piece,See Brake,0.1050549,RB2P6A,HOLD
+RB2P6B,Feed 2 | Bonded friction facing 6B,PROTOTYPE,1,piece,See Brake,0.1050549,RB2P6B,HOLD
+RB2L1,Feed 2 | Release coil terminal 1,PROTOTYPE,1,piece,See Brake,0.0072964,RB2L1,HOLD
+RB2L2,Feed 2 | Release coil terminal 2,PROTOTYPE,1,piece,See Brake,0.0072964,RB2L2,HOLD
+RB2E,Feed 2 | Insulating lead gland,PROTOTYPE,1,piece,See Brake,0.0257778,RB2E,HOLD
+RB2C,Feed 2 | Potted 24 V release winding,PROTOTYPE,1,piece,See Brake,8.7604794,RB2C,HOLD
+RB2G1,Feed 2 | Spacer and guide sleeve,PROTOTYPE,1,piece,See Brake,0.1770479,RB2G1,HOLD
+RB2T1,Feed 2 | Slotted tie and guide M2,PROTOTYPE,1,piece,See Brake,0.737387,RB2T1,HOLD
+RB2G2,Feed 2 | Spacer and guide sleeve,PROTOTYPE,1,piece,See Brake,0.1770479,RB2G2,HOLD
+RB2T2,Feed 2 | Slotted tie and guide M2,PROTOTYPE,1,piece,See Brake,0.737387,RB2T2,HOLD
+RB2G3,Feed 2 | Spacer and guide sleeve,PROTOTYPE,1,piece,See Brake,0.1770479,RB2G3,HOLD
+RB2T3,Feed 2 | Slotted tie and guide M2,PROTOTYPE,1,piece,See Brake,0.737387,RB2T3,HOLD
+RB2S1,Feed 2 | Application spring 1,PROTOTYPE,1,piece,See Brake,0.0985179,RB2S1,HOLD
+RB2S2,Feed 2 | Application spring 2,PROTOTYPE,1,piece,See Brake,0.0985179,RB2S2,HOLD
+RB2S3,Feed 2 | Application spring 3,PROTOTYPE,1,piece,See Brake,0.0985179,RB2S3,HOLD
+RB2S4,Feed 2 | Application spring 4,PROTOTYPE,1,piece,See Brake,0.0985179,RB2S4,HOLD
+RB2S5,Feed 2 | Application spring 5,PROTOTYPE,1,piece,See Brake,0.0985179,RB2S5,HOLD
+RB2S6,Feed 2 | Application spring 6,PROTOTYPE,1,piece,See Brake,0.0985179,RB2S6,HOLD
+RB2F,Feed 2 | Reaction and fixed friction plate,PROTOTYPE,1,piece,See Brake,23.157642,RB2F,HOLD
+RB2D1,Feed 2 | Floating intermediate stator 1,PROTOTYPE,1,piece,See Brake,3.2616247,RB2D1,HOLD
+RB2D2,Feed 2 | Floating intermediate stator 2,PROTOTYPE,1,piece,See Brake,3.2616247,RB2D2,HOLD
+RB2D3,Feed 2 | Floating intermediate stator 3,PROTOTYPE,1,piece,See Brake,3.2616247,RB2D3,HOLD
+RB2D4,Feed 2 | Floating intermediate stator 4,PROTOTYPE,1,piece,See Brake,3.2616247,RB2D4,HOLD
+RB2D5,Feed 2 | Floating intermediate stator 5,PROTOTYPE,1,piece,See Brake,3.2616247,RB2D5,HOLD
+RB2A,Feed 2 | Sliding armature,PROTOTYPE,1,piece,See Brake,13.7983387,RB2A,HOLD
+RB2Y,Feed 2 | Annular release yoke,PROTOTYPE,1,piece,See Brake,46.3574546,RB2Y,HOLD
+WBSL1,Flush M3 x 8 screw trial L1,PROTOTYPE,1,piece,See Mount,0.448675,WBSL1,HOLD
+WBSL2,Flush M3 x 8 screw trial L2,PROTOTYPE,1,piece,See Mount,0.448675,WBSL2,HOLD
+WBSL3,Flush M3 x 8 screw trial L3,PROTOTYPE,1,piece,See Mount,0.448675,WBSL3,HOLD
+WBSL4,Flush M3 x 8 screw trial L4,PROTOTYPE,1,piece,See Mount,0.448675,WBSL4,HOLD
+WBHL1,Floor capture M3 x 8 screw L1,PROTOTYPE,1,piece,See Mount,0.423243,WBHL1,HOLD
+WBHL2,Floor capture M3 x 8 screw L2,PROTOTYPE,1,piece,See Mount,0.423243,WBHL2,HOLD
+WBRL,Integral twin ear rail Al 6082 study L,PROTOTYPE,1,piece,See Mount,44.72783,WBRL,HOLD
+WBSR1,Flush M3 x 8 screw trial R1,PROTOTYPE,1,piece,See Mount,0.448675,WBSR1,HOLD
+WBSR2,Flush M3 x 8 screw trial R2,PROTOTYPE,1,piece,See Mount,0.448675,WBSR2,HOLD
+WBSR3,Flush M3 x 8 screw trial R3,PROTOTYPE,1,piece,See Mount,0.448675,WBSR3,HOLD
+WBSR4,Flush M3 x 8 screw trial R4,PROTOTYPE,1,piece,See Mount,0.448675,WBSR4,HOLD
+WBHR1,Floor capture M3 x 8 screw R1,PROTOTYPE,1,piece,See Mount,0.423243,WBHR1,HOLD
+WBHR2,Floor capture M3 x 8 screw R2,PROTOTYPE,1,piece,See Mount,0.423243,WBHR2,HOLD
+WBRR,Integral twin ear rail Al 6082 study R,PROTOTYPE,1,piece,See Mount,44.72783,WBRR,HOLD
